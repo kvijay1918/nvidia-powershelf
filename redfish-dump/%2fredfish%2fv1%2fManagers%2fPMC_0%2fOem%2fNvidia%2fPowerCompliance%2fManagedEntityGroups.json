@@ -1,0 +1,17 @@
+{
+    "@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/ManagedEntityGroups",
+    "@odata.type": "#NvidiaManagedEntityGroupCollection.NvidiaManagedEntityGroupCollection",
+    "Name": "Power Manager Managed Entity Groups",
+    "Members@odata.count": 3,
+    "Members": [
+        {
+            "@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/ManagedEntityGroups/ComputeBlade"
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/ManagedEntityGroups/NVSwitch"
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/ManagedEntityGroups/PowerShelfController"
+        }
+    ]
+}

@@ -1,0 +1,18 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#JsonSchemaFile.JsonSchemaFile",
+    "@odata.id": "/redfish/v1/JsonSchemas/NvidiaPowerPolicyCollection",
+    "@odata.type": "#JsonSchemaFile.v1_1_4.JsonSchemaFile",
+    "Description": "NvidiaPowerPolicyCollection schema",
+    "Id": "NvidiaPowerPolicyCollection",
+    "Languages": [
+        "en"
+    ],
+    "Location": [
+        {
+            "Language": "en",
+            "Uri": "/redfish/v1/JsonSchemas/NvidiaPowerPolicyCollection/NvidiaPowerPolicyCollection.json"
+        }
+    ],
+    "Name": "NvidiaPowerPolicyCollection schema",
+    "Schema": "NvidiaPowerPolicyCollection.NvidiaPowerPolicyCollection"
+}

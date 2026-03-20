@@ -1,0 +1,15 @@
+{
+    "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps1_temperature_hotspot",
+    "@odata.type": "#Sensor.v1_4_0.Sensor",
+    "Id": "ps1_temperature_hotspot",
+    "Name": "Psu1 Temperature Hotspot",
+    "Reading": 41.0,
+    "ReadingRangeMax": 0.0,
+    "ReadingRangeMin": 0.0,
+    "ReadingType": "Temperature",
+    "ReadingUnits": "Cel",
+    "Status": {
+        "Health": "OK",
+        "State": "Enabled"
+    }
+}

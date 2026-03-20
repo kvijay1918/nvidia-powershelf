@@ -1,0 +1,24 @@
+{
+    "@odata.id": "/redfish/v1/UpdateService/FirmwareInventory/FW_PMC_0",
+    "@odata.type": "#SoftwareInventory.v1_4_0.SoftwareInventory",
+    "Description": "BMC image",
+    "Id": "FW_PMC_0",
+    "Manufacturer": "NVIDIA",
+    "Name": "Software Inventory",
+    "RelatedItem": [
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0"
+        }
+    ],
+    "RelatedItem@odata.count": 1,
+    "SoftwareId": "1",
+    "Status": {
+        "Conditions": [],
+        "Health": "OK",
+        "HealthRollup": "OK",
+        "State": "Enabled"
+    },
+    "Updateable": true,
+    "Version": "24.05-1",
+    "WriteProtected": false
+}

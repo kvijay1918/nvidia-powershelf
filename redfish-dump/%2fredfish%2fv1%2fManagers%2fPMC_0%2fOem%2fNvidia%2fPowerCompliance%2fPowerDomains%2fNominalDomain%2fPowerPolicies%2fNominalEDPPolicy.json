@@ -1,0 +1,13 @@
+{
+    "@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/PowerDomains/NominalDomain/PowerPolicies/NominalEDPPolicy",
+    "@odata.type": "#NvidiaPowerPolicy.v1_0_0.NvidiaPowerPolicy",
+    "Id": "NominalEDPPolicy",
+    "Name": "Rack Nominal EDP Deassert Brake",
+    "Type": "Inclusive",
+    "Min": 0,
+    "Max": 65000,
+    "Unit": "Watts",
+    "DwellTime": "PT0.001S",
+    "AutoDeassertPowerBrake": false,
+    "PolicyActions": "DeassertPowerBrake"
+}

@@ -1,0 +1,38 @@
+{
+    "@odata.type": "#Assembly.v1_3_0.Assembly",
+    "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Assembly",
+    "Id": "Assembly",
+    "Name": "Assembly data for PowerShelf_0",
+    "Assemblies": [
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Assembly#/Assemblies/0",
+            "MemberId": "0",
+            "Name": "BMC Board FRU Assembly",
+            "Model": "<Board Product Name>",
+            "Vendor": "<Board Manufacturer>",
+            "PartNumber": "<Board Part Number>",
+            "SerialNumber": "<Board Serial Number>",
+            "ProductionDate": "2021-04-01T00:00:00Z",
+            "Location": {
+                "PartLocation": {
+                    "LocationType": "Embedded"
+                }
+            }
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Assembly#/Assemblies/1",
+            "MemberId": "1",
+            "Name": "BMC Product FRU Assembly",
+            "Model": "<Product Name>",
+            "Vendor": "<Product Manufacturer>",
+            "PartNumber": "<Product Part Number>",
+            "SerialNumber": "<Product Serial Number>",
+            "Version": "<Product Assembly Version>",
+            "Location": {
+                "PartLocation": {
+                    "LocationType": "Embedded"
+                }
+            }
+        }
+    ]
+}

@@ -1,0 +1,69 @@
+{
+    "@odata.type": "#PowerSupply.v1_6_0.PowerSupply",
+    "Id": "ps5",
+    "Name": "Power Supply PSU 5",
+    "Status": {
+        "State": "Enabled",
+        "Health": "OK"
+    },
+    "LineInputStatus": "Normal",
+    "Model": "RKS-440DC",
+    "Manufacturer": "Contoso Power",
+    "FirmwareVersion": "1.00",
+    "Version": "1.01",
+    "SerialNumber": "3488247",
+    "PartNumber": "23456-133",
+    "SparePartNumber": "93284-133",
+    "LocationIndicatorActive": false,
+    "HotPluggable": true,
+    "PowerCapacityWatts": 5500,
+    "PhaseWiringType": "OnePhase3Wire",
+    "PlugType": "IEC_60320_C14",
+    "InputNominalVoltageType": "AC200To277V",
+    "InputRanges": [
+        {
+            "NominalVoltageType": "AC200To277V",
+            "CapacityWatts": 5500
+        }
+    ],
+    "EfficiencyRatings": [
+        {
+            "LoadPercent": 10,
+            "EfficiencyPercent": 80
+        },
+        {
+            "LoadPercent": 20,
+            "EfficiencyPercent": 95
+        },
+        {
+            "LoadPercent": 100,
+            "EfficiencyPercent": 98
+        }
+    ],
+    "OutputRails": [
+        {
+            "NominalVoltage": 50,
+            "PhysicalContext": "DCBus"
+        }
+    ],
+    "Location": {
+        "PartLocation": {
+            "ServiceLabel": "PSU Bay 5",
+            "LocationType": "Bay",
+            "LocationOrdinalValue": 5
+        }
+    },
+    "Assembly": {
+        "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/PowerSubsystem/PowerSupplies/ps5/Assembly"
+    },
+    "Metrics": {
+        "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/PowerSubsystem/PowerSupplies/ps5/Metrics"
+    },
+    "Actions": {
+        "#PowerSupply.Reset": {
+            "target": "/redfish/v1/Chassis/PowerShelf_0/PowerSubsystem/PowerSupplies/ps5/PowerSupply.Reset"
+        }
+    },
+    "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/PowerSubsystem/PowerSupplies/ps5",
+    "@Redfish.Copyright": "Copyright 2014-2023 DMTF. For the full DMTF copyright policy, see http://www.dmtf.org/about/policies/copyright."
+}

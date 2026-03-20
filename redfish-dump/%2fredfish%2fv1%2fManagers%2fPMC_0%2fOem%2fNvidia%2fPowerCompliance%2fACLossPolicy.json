@@ -1,0 +1,14 @@
+{
+    "@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/ACLossPolicy",
+    "@odata.type": "#NvidiaPowerPolicy.v1_0_0.NvidiaPowerPolicy",
+    "Id": "ACLossPolicy",
+    "Name": "AC Loss Policy",
+    "Type": "Inclusive",
+    "Min": 0,
+    "Max": 0,
+    "Unit": "Watts",
+    "DwellTime": "PT0.001S",
+    "Description": "AC Loss Policy",
+    "AutoDeassertPowerBrake": false,
+    "PolicyActions": "AssertPowerBrake"
+}

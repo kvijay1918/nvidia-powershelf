@@ -1,0 +1,11 @@
+{
+    "@odata.id": "/redfish/v1/ComponentIntegrity",
+    "@odata.type": "#ComponentIntegrityCollection.ComponentIntegrityCollection",
+    "Name": "ComponentIntegrity Collection",
+    "Members@odata.count": 1,
+    "Members": [
+        {
+            "@odata.id": "/redfish/v1/ComponentIntegrity/ERoT_BMC_0"
+        }
+    ]
+}

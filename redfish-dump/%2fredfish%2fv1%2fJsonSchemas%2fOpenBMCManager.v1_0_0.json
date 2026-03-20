@@ -1,0 +1,18 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#JsonSchemaFile.JsonSchemaFile",
+    "@odata.id": "/redfish/v1/JsonSchemas/OpenBMCManager.v1_0_0",
+    "@odata.type": "#JsonSchemaFile.v1_1_4.JsonSchemaFile",
+    "Description": "OpenBMCManager.v1_0_0 schema",
+    "Id": "OpenBMCManager.v1_0_0",
+    "Languages": [
+        "en"
+    ],
+    "Location": [
+        {
+            "Language": "en",
+            "Uri": "/redfish/v1/JsonSchemas/OpenBMCManager.v1_0_0/OpenBMCManager.v1_0_0.json"
+        }
+    ],
+    "Name": "OpenBMCManager.v1_0_0 schema",
+    "Schema": "OpenBMCManager.v1_0_0.OpenBMCManager"
+}

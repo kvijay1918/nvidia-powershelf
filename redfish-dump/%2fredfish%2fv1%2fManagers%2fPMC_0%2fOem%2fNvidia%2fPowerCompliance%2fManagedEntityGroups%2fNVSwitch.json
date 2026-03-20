@@ -1,0 +1,11 @@
+{
+    "@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/ManagedEntityGroups/NVSwitch",
+    "@odata.type": "#NvidiaManagedEntityGroup.v1_0_0.NvidiaManagedEntityGroup",
+    "Id": "NVSwitch",
+    "Name": "NV Switch Managed Entity Group",
+    "Description": "NV Switch Managed Entities",
+    "CurrentManagedEntityId": "1",
+    "ManagedEntities": {
+        "@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/ManagedEntityGroups/NVSwitch/ManagedEntities"
+    }
+}

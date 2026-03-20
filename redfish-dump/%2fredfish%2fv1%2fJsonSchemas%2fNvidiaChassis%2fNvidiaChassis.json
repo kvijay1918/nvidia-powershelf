@@ -1,0 +1,33 @@
+{
+    "$id": "/schemas/v1/JsonSchemas/NvidiaChassis.json",
+    "$schema": "http://redfish.dmtf.org/schemas/v1/redfish-schema-v1.json",
+    "copyright": "Copyright 2021-2024 NVIDIA. For the full NVIDIA copyright policy, see LICENSE.md",
+    "definitions": {
+        "AuxPowerReset": {
+            "anyOf": [
+                {
+                    "$ref": "/schemas/v1/JsonSchemas/NvidiaChassis.v1_6_0.json#/definitions/AuxPowerReset"
+                },
+                {
+                    "$ref": "/schemas/v1/JsonSchemas/NvidiaChassis.v1_7_0.json#/definitions/AuxPowerReset"
+                },
+                {
+                    "$ref": "/schemas/v1/JsonSchemas/NvidiaChassis.v1_8_0.json#/definitions/AuxPowerReset"
+                }
+            ],
+            "description": "This action is used to manage and reset auxiliary power modules or power paths without shutting down the main system power, as specified by NVIDIA.",
+            "longDescription": "This action is used to manage and reset auxiliary power modules or power paths without shutting down the main system power, as specified by NVIDIA."
+        },
+        "BootProtectedDevice": {
+            "anyOf": [
+                {
+                    "$ref": "/schemas/v1/JsonSchemas/NvidiaChassis.v1_8_0.json#/definitions/BootProtectedDevice"
+                }
+            ],
+            "description": "This action is used to send an ap boot signal when manual boot is enabled.",
+            "longDescription": "This action shall send an ap boot signal when manual boot is enabled."
+        }
+    },
+    "owningEntity": "NVIDIA",
+    "title": "#NvidiaChassis"
+}

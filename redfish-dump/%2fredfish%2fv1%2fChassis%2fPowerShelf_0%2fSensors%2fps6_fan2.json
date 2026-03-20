@@ -1,0 +1,15 @@
+{
+    "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps6_fan2",
+    "@odata.type": "#Sensor.v1_4_0.Sensor",
+    "Id": "ps6_fan2",
+    "Name": "Psu6 Fan2",
+    "Reading": 6840.0,
+    "ReadingRangeMax": 0.0,
+    "ReadingRangeMin": 0.0,
+    "ReadingType": "Rotational",
+    "ReadingUnits": "RPM",
+    "Status": {
+        "Health": "OK",
+        "State": "Enabled"
+    }
+}

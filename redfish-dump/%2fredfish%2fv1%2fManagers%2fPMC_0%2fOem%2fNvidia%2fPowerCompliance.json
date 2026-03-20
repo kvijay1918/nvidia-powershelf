@@ -1,0 +1,33 @@
+{
+	"@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance",
+	"@odata.type": "#NvidiaPowerComplianceManager.v1_0_0.NvidiaPowerComplianceManager",
+	"Id": "PowerCompliance",
+	"Name": "Rack Power Compliance",
+	"Actions": {
+		"#NvidiaPowerComplianceManager.AssertPowerBrake": {
+			"target": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/Actions/NvidiaPowerComplianceManager.AssertPowerBrake"
+		},
+		"#NvidiaPowerComplianceManager.DeassertPowerBrake": {
+			"target": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/Actions/NvidiaPowerComplianceManager.DeassertPowerBrake"
+		}
+	},
+	"PowerDomains": {
+		"@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/PowerDomains"
+	},
+	"ManagedEntityGroups": {
+		"@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/ManagedEntityGroups"
+	},
+	"PowerStateGroup": {
+		"@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/PowerStateGroup"
+	},
+	"ACLossPolicy": {
+		"@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/ACLossPolicy"
+	},
+	"PSUCompliancePolicy": {
+		"@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/PSUCompliancePolicy"
+	},
+	"PSURedundancy": {
+		"@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/PSURedundancy"
+	},
+	"ManagerType": "PowerManager"
+}

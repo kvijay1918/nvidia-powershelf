@@ -1,0 +1,18 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#JsonSchemaFile.JsonSchemaFile",
+    "@odata.id": "/redfish/v1/JsonSchemas/NVMeDomainCollection",
+    "@odata.type": "#JsonSchemaFile.v1_1_4.JsonSchemaFile",
+    "Description": "NVMeDomainCollection schema",
+    "Id": "NVMeDomainCollection",
+    "Languages": [
+        "en"
+    ],
+    "Location": [
+        {
+            "Language": "en",
+            "Uri": "/redfish/v1/JsonSchemas/NVMeDomainCollection/NVMeDomainCollection.json"
+        }
+    ],
+    "Name": "NVMeDomainCollection schema",
+    "Schema": "NVMeDomainCollection.NVMeDomainCollection"
+}

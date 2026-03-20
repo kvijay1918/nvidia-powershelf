@@ -1,0 +1,17 @@
+{
+    "@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/ManagedEntityGroups/ComputeBlade/ManagedEntities",
+    "@odata.type": "#NvidiaManagedEntityCollection.NvidiaManagedEntityCollection",
+    "Name": "Power Manager Managed Entity Collection",
+    "Members@odata.count": 3,
+    "Members": [
+        {
+            "@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/ManagedEntityGroups/ComputeBlade/ManagedEntities/1"
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/ManagedEntityGroups/ComputeBlade/ManagedEntities/2"
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/ManagedEntityGroups/ComputeBlade/ManagedEntities/3"
+        }
+    ]
+}

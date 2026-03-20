@@ -1,0 +1,18 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#JsonSchemaFile.JsonSchemaFile",
+    "@odata.id": "/redfish/v1/JsonSchemas/NvidiaManager.v1_6_0",
+    "@odata.type": "#JsonSchemaFile.v1_1_4.JsonSchemaFile",
+    "Description": "NvidiaManager.v1_6_0 schema",
+    "Id": "NvidiaManager.v1_6_0",
+    "Languages": [
+        "en"
+    ],
+    "Location": [
+        {
+            "Language": "en",
+            "Uri": "/redfish/v1/JsonSchemas/NvidiaManager.v1_6_0/NvidiaManager.v1_6_0.json"
+        }
+    ],
+    "Name": "NvidiaManager.v1_6_0 schema",
+    "Schema": "NvidiaManager.v1_6_0.NvidiaManager"
+}

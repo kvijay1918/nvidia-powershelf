@@ -1,0 +1,32 @@
+{
+    "$id": "/schemas/v1/JsonSchemas/NvidiaDebugToken.json",
+    "$ref": "#/definitions/NvidiaDebugToken",
+    "$schema": "http://redfish.dmtf.org/schemas/v1/redfish-schema-v1.json",
+    "copyright": "Copyright 2021-2024 NVIDIA. For the full NVIDIA copyright policy, see LICENSE.md",
+    "definitions": {
+        "NvidiaDebugToken": {
+            "anyOf": [
+                {
+                    "$ref": "http://redfish.dmtf.org/schemas/v1/odata-v4.json#/definitions/idRef"
+                },
+                {
+                    "$ref": "/schemas/v1/JsonSchemas/NvidiaDebugToken.v1_0_0.json#/definitions/NvidiaDebugToken"
+                },
+                {
+                    "$ref": "/schemas/v1/JsonSchemas/NvidiaDebugToken.v1_1_0.json#/definitions/NvidiaDebugToken"
+                }
+            ],
+            "deletable": false,
+            "description": "This is the schema definition for the debug token resource.",
+            "insertable": false,
+            "longDescription": "This resource shall be used to represent debug token for a Redfish implementation.",
+            "updatable": false,
+            "uris": [
+                "/redfish/v1/Chassis/{ChassisId}/Oem/Nvidia/DebugToken",
+                "/redfish/v1/Systems/{ComputerSystemId}/Oem/Nvidia/CPUDebugToken"
+            ]
+        }
+    },
+    "owningEntity": "NVIDIA",
+    "title": "#NvidiaDebugToken.NvidiaDebugToken"
+}

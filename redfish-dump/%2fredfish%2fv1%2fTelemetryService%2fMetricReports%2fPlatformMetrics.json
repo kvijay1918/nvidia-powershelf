@@ -1,0 +1,317 @@
+{
+    "@odata.id": "/redfish/v1/TelemetryService/MetricReports/PlatformMetrics",
+    "@odata.type": "#MetricReport.v1_4_2.MetricReport",
+    "Id": "PlatformMetrics",
+    "MetricReportDefinition": {
+        "@odata.id": "/redfish/v1/TelemetryService/MetricReportDefinitions/PlatformMetrics"
+    },
+    "MetricValues": [
+        {
+            "MetricProperty": "/redfish/v1/Chassis/PMC_0/Sensors/BMC_0_DCSCM_Temp_0",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/Chassis_0/Sensors/Chassis_0_FAN_1_FRONT",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/Chassis_0/Sensors/Chassis_0_FAN_1_PWM",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/Chassis_0/Sensors/Chassis_0_FAN_1_REAR",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/Chassis_0/Sensors/Chassis_0_FAN_2_FRONT",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/Chassis_0/Sensors/Chassis_0_FAN_2_PWM",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/Chassis_0/Sensors/Chassis_0_FAN_2_REAR",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/Chassis_0/Sensors/Chassis_0_FAN_3_FRONT",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/Chassis_0/Sensors/Chassis_0_FAN_3_PWM",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/Chassis_0/Sensors/Chassis_0_FAN_3_REAR",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/Chassis_0/Sensors/Chassis_0_FAN_4_FRONT",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/Chassis_0/Sensors/Chassis_0_FAN_4_PWM",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/Chassis_0/Sensors/Chassis_0_FAN_4_REAR",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/Chassis_0/Sensors/Chassis_0_FAN_5_FRONT",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/Chassis_0/Sensors/Chassis_0_FAN_5_PWM",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/Chassis_0/Sensors/Chassis_0_FAN_5_REAR",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/Chassis_0/Sensors/Chassis_0_FAN_6_FRONT",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/Chassis_0/Sensors/Chassis_0_FAN_6_PWM",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/Chassis_0/Sensors/Chassis_0_FAN_6_REAR",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/Chassis_0/Sensors/Chassis_0_Front_IO_Temp_0",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/Chassis_0/Sensors/Chassis_0_LeakDetector_0_ColdPlate",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/Chassis_0/Sensors/Chassis_0_LeakDetector_0_Manifold",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/Chassis_0/Sensors/Chassis_0_LeakDetector_1_ColdPlate",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/Chassis_0/Sensors/Chassis_0_LeakDetector_1_Manifold",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/Chassis_0/Sensors/Chassis_0_TotalHSC_Power_0",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/IO_Board_0/Sensors/IO_Board_0_CX7_0_Temp_0",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/IO_Board_0/Sensors/IO_Board_0_CX7_1_Temp_0",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/IO_Board_1/Sensors/IO_Board_1_CX7_0_Temp_0",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/IO_Board_1/Sensors/IO_Board_1_CX7_1_Temp_0",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/NVME_M2_0/Sensors/NVME_M2_0_Temp_0",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/PDB_0/Sensors/PCB_0_HSC_0_Cur_0",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/PDB_0/Sensors/PCB_0_HSC_0_Pwr_0",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/PDB_0/Sensors/PCB_0_HSC_0_Temp_0",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/PDB_0/Sensors/PCB_0_HSC_0_Volt_In_0",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/PDB_0/Sensors/PCB_0_HSC_0_Volt_Out_0",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/PDB_0/Sensors/PCB_0_HSC_1_Cur_0",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/PDB_0/Sensors/PCB_0_HSC_1_Pwr_0",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/PDB_0/Sensors/PCB_0_HSC_1_Temp_0",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/PDB_0/Sensors/PCB_0_HSC_1_Volt_In_0",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/PDB_0/Sensors/PCB_0_HSC_1_Volt_Out_0",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/PDB_0/Sensors/PCB_0_Vreg_0_Temp_0",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/PDB_0/Sensors/PCB_0_Vreg_0_Temp_1",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/PDB_0/Sensors/PCB_0_Vreg_1_Temp_0",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/PDB_0/Sensors/PCB_0_Vreg_1_Temp_1",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/Riser_Slot1_BlueField_3_SmartNIC_Main_Card/Sensors/Riser_Slot1_BlueField_3_SmartNIC_Main_Card_NIC_Temp_0",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/Riser_Slot1_BlueField_3_SmartNIC_Main_Card/Sensors/BF3_Slot_1_Port_0_Temp",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/Riser_Slot1_BlueField_3_SmartNIC_Main_Card/Sensors/BF3_Slot_1_Port_1_Temp",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/Riser_Slot1_BlueField_3_SmartNIC_Main_Card/Sensors/BF3_Slot_1_NIC_Temp_0",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/Riser_Slot2_BlueField_3_SmartNIC_Main_Card/Sensors/Riser_Slot2_BlueField_3_SmartNIC_Main_Card_NIC_0_Temp_0",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/Riser_Slot2_BlueField_3_SmartNIC_Main_Card/Sensors/BF3_Slot_2_Port_0_Temp",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/Riser_Slot2_BlueField_3_SmartNIC_Main_Card/Sensors/BF3_Slot_2_Port_1_Temp",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/Riser_Slot2_BlueField_3_SmartNIC_Main_Card/Sensors/BF3_Slot_2_NIC_Temp_0",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/StorageBackplane_0/Sensors/StorageBackplane_0_SSD_0_Temp_0",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/StorageBackplane_0/Sensors/StorageBackplane_0_SSD_1_Temp_0",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/StorageBackplane_0/Sensors/StorageBackplane_0_SSD_2_Temp_0",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/StorageBackplane_0/Sensors/StorageBackplane_0_SSD_3_Temp_0",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/StorageBackplane_1/Sensors/StorageBackplane_1_SSD_0_Temp_0",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/StorageBackplane_1/Sensors/StorageBackplane_1_SSD_1_Temp_0",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/StorageBackplane_1/Sensors/StorageBackplane_1_SSD_2_Temp_0",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        },
+        {
+            "MetricProperty": "/redfish/v1/Chassis/StorageBackplane_1/Sensors/StorageBackplane_1_SSD_3_Temp_0",
+            "MetricValue": "<value>",
+            "Timestamp": "2024-03-14T17:21:08.412+00:00"
+        }
+    ],
+    "Name": "PlatformMetrics",
+    "Oem": {
+        "Nvidia": {
+            "@odata.type": "#NvidiaMetricReport.v1_0_0.NvidiaMetricReport",
+            "SensingIntervalMilliseconds": 250
+        }
+    }
+}

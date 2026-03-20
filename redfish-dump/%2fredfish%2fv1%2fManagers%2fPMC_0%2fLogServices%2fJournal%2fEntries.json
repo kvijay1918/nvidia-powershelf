@@ -1,0 +1,8 @@
+{
+    "@odata.id": "/redfish/v1/Managers/PMC_0/LogServices/Journal/Entries",
+    "@odata.type": "#LogEntryCollection.LogEntryCollection",
+    "Description": "Collection of BMC Journal Entries",
+    "Members": [],
+    "Members@odata.count": 0,
+    "Name": "Open BMC Journal Entries"
+}

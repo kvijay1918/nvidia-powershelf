@@ -1,0 +1,16 @@
+{
+    "@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/PowerStateGroup",
+    "@odata.type": "#NvidiaPowerStateGroup.v1_0_0.NvidiaPowerStateGroup",
+    "Id": "PowerState",
+    "Name": "Power State Group",
+    "PscId": "1",
+    "GeneratedWatts": 450,
+    "NumberOfPscs": 2,
+    "NumberOfLocalPsus": 4,
+    "PowerShelfControllers": {
+        "@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/PowerStateGroup/PowerShelfControllers"
+    },
+    "PowerSupplies": {
+        "@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/PowerStateGroup/PowerSupplies"
+    }
+}

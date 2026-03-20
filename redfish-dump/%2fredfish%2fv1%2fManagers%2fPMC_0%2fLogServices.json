@@ -1,0 +1,19 @@
+{
+    "@odata.type": "#LogServiceCollection.LogServiceCollection",
+    "Name": "Log Service Collection",
+    "Description": "Collection of Log Services for this Manager",
+    "Members@odata.count": 3,
+    "Members": [
+        {
+            "@odata.id": "/redfish/v1/Managers/PMC_0/LogServices/Log"
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/PMC_0/LogServices/Dump"
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/PMC_0/LogServices/Journal"
+        }
+    ],
+    "@odata.id": "/redfish/v1/Managers/PMC_0/LogServices",
+    "@Redfish.Copyright": "Copyright 2014-2023 DMTF. For the full DMTF copyright policy, see http://www.dmtf.org/about/policies/copyright."
+}

@@ -1,0 +1,24 @@
+{
+    "@odata.id": "/redfish/v1/UpdateService/FirmwareInventory/FW_PSU_3",
+    "@odata.type": "#SoftwareInventory.v1_10_0.SoftwareInventory",
+    "Description": "Other image",
+    "Id": "FW_PSU_3",
+    "Manufacturer": "NVIDIA",
+    "Name": "Software Inventory",
+    "AssociatedPhysicalContext": "PowerSupply",
+    "RelatedItem": [
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/PowerSubsystem/PowerSupplies/ps3"
+        }
+    ],
+    "RelatedItem@odata.count": 1,
+    "SoftwareId": "0x0050",
+    "Status": {
+        "Conditions": [],
+        "Health": "OK",
+        "HealthRollup": "OK",
+        "State": "Enabled"
+    },
+    "Updateable": true,
+    "Version": "0.39"
+}

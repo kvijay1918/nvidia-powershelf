@@ -1,0 +1,14 @@
+{
+    "@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/PowerDomains/CustomDomain/PowerPolicies",
+    "@odata.type": "#NvidiaPowerPolicyCollection.NvidiaPowerPolicyCollection",
+    "Name": "Rack Power Manager Policies",
+    "Members@odata.count": 2,
+    "Members": [
+        {
+            "@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/PowerDomains/CustomDomain/PowerPolicies/TDPWarningPolicy"
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/PowerDomains/CustomDomain/PowerPolicies/MaxTDPPolicy"
+        }
+    ]
+}

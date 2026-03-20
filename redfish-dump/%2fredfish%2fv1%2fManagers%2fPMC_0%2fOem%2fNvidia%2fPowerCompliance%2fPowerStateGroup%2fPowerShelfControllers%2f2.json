@@ -1,0 +1,11 @@
+{
+    "@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/PowerStateGroup/PowerShelfControllers/2",
+    "@odata.type": "#NvidiaPscState.v1_0_0.NvidiaPscState",
+    "Id": "2",
+    "Name": "States for PowerShelfController 2",
+    "PscId": "2",
+    "NumOfOperationalPsus": 3,
+    "PowerBrakeAssert": false,
+    "MillisecondsSinceLastHeartbeat": 4,
+    "Status": "NotResponding"
+}

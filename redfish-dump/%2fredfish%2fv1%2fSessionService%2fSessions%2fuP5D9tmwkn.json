@@ -1,0 +1,9 @@
+{
+    "@odata.id": "/redfish/v1/SessionService/Sessions/uP5D9tmwkn",
+    "@odata.type": "#Session.v1_5_0.Session",
+    "ClientOriginIPAddress": "10.127.20.59",
+    "Description": "Manager User Session",
+    "Id": "uP5D9tmwkn",
+    "Name": "User Session",
+    "UserName": "root"
+}

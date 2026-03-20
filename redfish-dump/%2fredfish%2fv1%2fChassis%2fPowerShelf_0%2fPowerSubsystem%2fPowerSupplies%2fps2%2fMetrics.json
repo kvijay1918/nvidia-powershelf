@@ -1,0 +1,50 @@
+{
+    "@odata.type": "#PowerSupplyMetrics.v1_1_2.PowerSupplyMetrics",
+    "Id": "Metrics",
+    "Name": "Metrics for Power Supply 2",
+    "Status": {
+        "State": "Enabled",
+        "Health": "OK"
+    },
+    "FanSpeedsPercent": [
+        {
+            "DataSourceUri": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps2_fan1",
+            "DeviceName": "fan1",
+            "Reading": 68,
+            "SpeedRPM": 3290
+        },
+        {
+            "DataSourceUri": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps2_fan2",
+            "DeviceName": "fan2",
+            "Reading": 68,
+            "SpeedRPM": 3290
+            }    
+    ],
+    "InputCurrentAmps": {
+        "DataSourceUri": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps2_input_current",
+        "Reading": 5.19
+    },
+    "InputPowerWatts": {
+        "DataSourceUri": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps2_input_power",
+        "Reading": 937.4
+    },
+    "InputVoltage": {
+        "DataSourceUri": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps2_input_voltage",
+        "Reading": 230.2
+    },
+    "OutputPowerWatts": {
+        "DataSourceUri": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps2_output_power",
+        "Reading": 937.4
+    },
+    "TemperatureCelsius": {
+        "DataSourceUri": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps2_temperature_hotspot",
+        "Reading": 43.9
+    },
+    "Actions": {
+        "#PowerSupplyMetrics.ResetMetrics": {
+            "target": "/redfish/v1/Chassis/PowerShelf_0/PowerSubsystem/PowerSupplies/ps2/Metrics/PowerSupplyMetrics.ResetMetrics"
+        }
+    },
+    "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/PowerSubsystem/PowerSupplies/ps2/Metrics",
+    "@Redfish.Copyright": "Copyright 2014-2023 DMTF. For the full DMTF copyright policy, see http://www.dmtf.org/about/policies/copyright."
+}

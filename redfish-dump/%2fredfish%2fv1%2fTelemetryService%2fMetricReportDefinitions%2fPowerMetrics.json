@@ -1,0 +1,54 @@
+{
+    "@odata.id": "/redfish/v1/TelemetryService/MetricReportDefinitions/PowerMetrics",
+    "@odata.type": "#MetricReportDefinition.v1_4_1.MetricReportDefinition",
+    "Id": "PowerMetrics",
+    "MetricProperties": [
+        "/redfish/v1/Chassis/PowerShelf_0/Sensors/{PSWild}/{PSSensorWild}",
+        "/redfish/v1/Chassis/Rack/Sensors/{RSWild}"
+    ],
+    "MetricReport": {
+        "@odata.id": "/redfish/v1/TelemetryService/MetricReports/PowerMetrics"
+    },
+    "MetricReportDefinitionType": "OnRequest",
+    "Name": "PowerMetrics",
+    "ReportActions": [
+        "LogToMetricReportsCollection"
+    ],
+    "ReportUpdates": "Overwrite",
+    "Status": {
+        "State": "Enabled"
+    },
+    "Wildcards": [
+        {
+            "Name": "PSWild",
+            "Values": [
+                "ps1",
+                "ps2",
+                "ps3",
+                "ps4",
+                "ps5",
+                "ps6"
+            ]
+        },
+        {
+            "Name": "PSSensorWild",
+            "Values": [
+                "fan1",
+                "fan2",
+                "input_current",
+                "input_power",
+                "input_voltage",
+                "output_power",
+                "temp_clip_minus",
+                "temp_clip_plus",
+                "temperature_hotspot"
+            ]
+        },        {
+            "Name": "RSWild",
+            "Values": [
+                "RackTotalPower"
+	    
+	    ]
+        }
+    ]
+}

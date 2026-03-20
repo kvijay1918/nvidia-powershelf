@@ -1,0 +1,26 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#LogService.LogService",
+    "@odata.id": "/redfish/v1/TelemetryService/LogService",
+    "@odata.type": "#LogService.v1_2_0.LogService",
+    "Actions": {
+        "#LogService.ClearLog": {
+            "target": "/redfish/v1/TelemetryService/LogService/Actions/LogService.ClearLog"
+        }
+    },
+    "DateTime": "2024-07-15T21:03:54-00:00",
+    "DateTimeLocalOffset": "-00:00",
+    "Description": "Telemetry Log Service",
+    "Entries": {
+        "@odata.id": "/redfish/v1/TelemetryService/LogService/Entries"
+    },
+    "Id": "TelemetryLogService",
+    "LogEntryType": "Multiple",
+    "MaxNumberOfRecords": 100,
+    "Name": "Telemetry Log Service",
+    "OverWritePolicy": "WrapsWhenFull",
+    "ServiceEnabled": true,
+    "Status": {
+        "Health": "OK",
+        "State": "Enabled"
+    }
+}

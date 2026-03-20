@@ -1,0 +1,27 @@
+{
+    "$id": "/schemas/v1/JsonSchemas/NvidiaPowerStateGroup.json",
+    "$ref": "#/definitions/NvidiaPowerStateGroup",
+    "$schema": "http://redfish.dmtf.org/schemas/v1/redfish-schema-v1.json",
+    "copyright": "Copyright 2021-2024 NVIDIA. For the full NVIDIA copyright policy, see LICENSE.md",
+    "definitions": {
+        "NvidiaPowerStateGroup": {
+            "anyOf": [
+                {
+                    "$ref": "http://redfish.dmtf.org/schemas/v1/odata-v4.json#/definitions/idRef"
+                },
+                {
+                    "$ref": "/schemas/v1/JsonSchemas/NvidiaPowerStateGroup.v1_0_0.json#/definitions/NvidiaPowerStateGroup"
+                }
+            ],
+            "deletable": false,
+            "insertable": false,
+            "updatable": true,
+            "uris": [
+                "/redfish/v1/Managers/{ManagerId}/Oem/Nvidia/PowerCompliance/PowerStateGroup",
+                "/redfish/v1/Managers/{ManagerId}/Oem/Nvidia/PowerCompliance/PowerStateGroup/"
+            ]
+        }
+    },
+    "owningEntity": "NVIDIA",
+    "title": "#NvidiaPowerStateGroup.NvidiaPowerStateGroup"
+}

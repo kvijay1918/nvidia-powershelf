@@ -1,0 +1,15 @@
+{
+    "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps6_input_voltage",
+    "@odata.type": "#Sensor.v1_4_0.Sensor",
+    "Id": "ps6_input_voltage",
+    "Name": "Psu6 Input Voltage",
+    "Reading": 238.5,
+    "ReadingRangeMax": 300.0,
+    "ReadingRangeMin": 0.0,
+    "ReadingType": "Voltage",
+    "ReadingUnits": "V",
+    "Status": {
+        "Health": "OK",
+        "State": "Enabled"
+    }
+}

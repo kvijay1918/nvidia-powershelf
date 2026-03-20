@@ -1,0 +1,10 @@
+{
+    "@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/PSURedundancy",
+    "@odata.type": "#NvidiaPSURedundancy.v1_0_0.NvidiaPSURedundancy",
+    "Id": "PSURedundancy",
+    "Name": "PSU Redundancy",
+    "MaxNumSupported": "6",
+    "MinNumNeeded": "0",
+    "RedundancySetting" : "NoRedundancy",
+    "Description": "PSU Redundancy"
+}

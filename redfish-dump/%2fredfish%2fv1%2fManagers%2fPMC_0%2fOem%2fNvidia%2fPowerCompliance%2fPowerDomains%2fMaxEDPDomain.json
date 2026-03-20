@@ -1,0 +1,14 @@
+{
+    "@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/PowerDomains/MaxEDPDomain",
+    "@odata.type": "#NvidiaPowerDomain.v1_0_0.NvidiaPowerDomain",
+    "Id": "MaxEDPDomain",
+    "Name": "RackMaxEdp",
+    "Value": 65000,
+    "Type": "Above",
+    "Unit": "Watts",
+    "SensorReadingType": "Power",
+    "SensorImpl": "Synthesized",
+    "PowerPolicies": {
+        "@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/PowerDomains/MaxEDPDomain/PowerPolicies"
+    }
+}

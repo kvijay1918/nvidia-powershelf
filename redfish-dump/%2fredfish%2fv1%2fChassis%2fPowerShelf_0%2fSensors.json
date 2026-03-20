@@ -1,0 +1,174 @@
+{
+    "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors",
+    "@odata.type": "#SensorCollection.SensorCollection",
+    "Description": "Collection of Sensors for this Chassis",
+    "Members": [
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps1_fan1"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps1_fan2"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps1_input_current"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps1_input_power"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps1_input_voltage"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps1_output_power"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps1_temp_clip_minus"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps1_temp_clip_plus"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps1_temperature_hotspot"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps2_fan1"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps2_fan2"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps2_input_current"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps2_input_power"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps2_input_voltage"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps2_output_power"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps2_temp_clip_minus"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps2_temp_clip_plus"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps2_temperature_hotspot"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps3_fan1"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps3_fan2"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps3_input_current"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps3_input_power"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps3_input_voltage"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps3_output_power"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps3_temp_clip_minus"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps3_temp_clip_plus"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps3_temperature_hotspot"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps4_fan1"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps4_fan2"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps4_input_current"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps4_input_power"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps4_input_voltage"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps4_output_power"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps4_temp_clip_minus"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps4_temp_clip_plus"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps4_temperature_hotspot"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps5_fan1"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps5_fan2"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps5_input_current"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps5_input_power"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps5_input_voltage"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps5_output_power"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps5_temp_clip_minus"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps5_temp_clip_plus"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps5_temperature_hotspot"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps6_fan1"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps6_fan2"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps6_input_current"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps6_input_power"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps6_input_voltage"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps6_output_power"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps6_temp_clip_minus"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps6_temp_clip_plus"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps6_temperature_hotspot"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/RackPower"
+        }
+    ],
+    "Members@odata.count": 55,
+    "Name": "Sensors"
+}

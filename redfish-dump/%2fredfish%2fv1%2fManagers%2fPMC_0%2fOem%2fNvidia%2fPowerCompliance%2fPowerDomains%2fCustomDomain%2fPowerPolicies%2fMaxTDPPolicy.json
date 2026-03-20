@@ -1,0 +1,13 @@
+{
+    "@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/PowerDomains/CustomDomain/PowerPolicies/MaxTDPPolicy",
+    "@odata.type": "#NvidiaPowerPolicy.v1_0_0.NvidiaPowerPolicy",
+    "Id": "MaxTDPPolicy",
+    "Name": "Rack Max TDP Limit",
+    "Type": "Inclusive",
+    "Min": 41000,
+    "Max": 9223372036854775807,
+    "Unit": "Watts",
+    "DwellTime": "PT0.001S",
+    "AutoDeassertPowerBrake": false,
+    "PolicyActions": "AssertPowerBrake"
+}

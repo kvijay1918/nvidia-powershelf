@@ -1,0 +1,18 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#JsonSchemaFile.JsonSchemaFile",
+    "@odata.id": "/redfish/v1/JsonSchemas/OemAccountService.v1_0_0",
+    "@odata.type": "#JsonSchemaFile.v1_1_4.JsonSchemaFile",
+    "Description": "OemAccountService.v1_0_0 schema",
+    "Id": "OemAccountService.v1_0_0",
+    "Languages": [
+        "en"
+    ],
+    "Location": [
+        {
+            "Language": "en",
+            "Uri": "/redfish/v1/JsonSchemas/OemAccountService.v1_0_0/OemAccountService.v1_0_0.json"
+        }
+    ],
+    "Name": "OemAccountService.v1_0_0 schema",
+    "Schema": "OemAccountService.v1_0_0.OemAccountService"
+}

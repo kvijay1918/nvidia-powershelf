@@ -1,0 +1,595 @@
+{
+    "$id": "/schemas/v1/JsonSchemas/NvidiaManager.v1_2_0.json",
+    "$schema": "http://redfish.dmtf.org/schemas/v1/redfish-schema-v1.json",
+    "copyright": "Copyright 2021-2024 NVIDIA. For the full NVIDIA copyright policy, see LICENSE.md",
+    "definitions": {
+        "AsyncOOBRawCommand": {
+            "actionResponse": {
+                "$ref": "#/definitions/AsyncOOBRawCommandResponse"
+            },
+            "additionalProperties": false,
+            "description": "This action is used to invoke an asynchronous command defined in SMBPBI specification.",
+            "longDescription": "This action shall invoke an asynchronous command defined in SMBPBI specification.",
+            "parameters": {
+                "AsyncArg1": {
+                    "description": "Arg1 of an asynchronous command defined in SMBPBI specification.",
+                    "longDescription": "This parameter shall contain the Arg1 of an asynchronous command defined in SMBPBI specification.",
+                    "requiredParameter": true,
+                    "type": "string"
+                },
+                "AsyncDataIn": {
+                    "description": "The input data of an asynchronous command defined in SMBPBI specification.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "longDescription": "This parameter shall contain the input data of an asynchronous command defined in SMBPBI specification.",
+                    "type": "array"
+                },
+                "RequestedDataOutBytes": {
+                    "description": "The requested bytes of output data for an asynchronous command defined in SMBPBI specification.",
+                    "longDescription": "This parameter shall contain the requested bytes of output data for an asynchronous command defined in SMBPBI specification.",
+                    "requiredParameter": true,
+                    "type": "integer"
+                },
+                "TargetInstanceId": {
+                    "description": "The instance ID of the target.",
+                    "longDescription": "This parameter shall contain the instance ID of the target.",
+                    "requiredParameter": true,
+                    "type": "integer"
+                },
+                "TargetType": {
+                    "$ref": "#/definitions/OOBRawCommandTargetType",
+                    "description": "The type of the target.",
+                    "longDescription": "This parameter shall contain the type of the target.",
+                    "requiredParameter": true
+                }
+            },
+            "patternProperties": {
+                "^([a-zA-Z_][a-zA-Z0-9_]*)?@(odata|Redfish|Message)\\.[a-zA-Z_][a-zA-Z0-9_]*$": {
+                    "description": "This property shall specify a valid odata or Redfish property.",
+                    "type": [
+                        "array",
+                        "boolean",
+                        "integer",
+                        "number",
+                        "null",
+                        "object",
+                        "string"
+                    ]
+                }
+            },
+            "properties": {
+                "target": {
+                    "description": "Link to invoke action",
+                    "format": "uri-reference",
+                    "type": "string"
+                },
+                "title": {
+                    "description": "Friendly action name",
+                    "type": "string"
+                }
+            },
+            "type": "object"
+        },
+        "AsyncOOBRawCommandResponse": {
+            "additionalProperties": false,
+            "description": "The response from an asynchronous raw command defined in SMBPBI specification.",
+            "longDescription": "This object shall contain the response from an asynchronous raw command defined in SMBPBI specification.",
+            "patternProperties": {
+                "^([a-zA-Z_][a-zA-Z0-9_]*)?@(odata|Redfish|Message)\\.[a-zA-Z_][a-zA-Z0-9_]*$": {
+                    "description": "This property shall specify a valid odata or Redfish property.",
+                    "type": [
+                        "array",
+                        "boolean",
+                        "integer",
+                        "number",
+                        "null",
+                        "object",
+                        "string"
+                    ]
+                }
+            },
+            "properties": {
+                "AsyncDataOut": {
+                    "description": "The output data of an asynchronous command defined in SMBPBI specification.",
+                    "items": {
+                        "type": [
+                            "string",
+                            "null"
+                        ]
+                    },
+                    "longDescription": "This property shall contain the output data of an asynchronous command defined in SMBPBI specification.",
+                    "readonly": true,
+                    "type": "array"
+                },
+                "DataOut": {
+                    "description": "Data-Out defined in SMBPBI specification.",
+                    "items": {
+                        "type": [
+                            "string",
+                            "null"
+                        ]
+                    },
+                    "longDescription": "This property shall contain the Data-Out defined in SMBPBI specification.",
+                    "readonly": true,
+                    "type": "array"
+                },
+                "StatusRegister": {
+                    "description": "Status Register defined in SMBPBI specification.",
+                    "items": {
+                        "type": [
+                            "string",
+                            "null"
+                        ]
+                    },
+                    "longDescription": "This property shall contain the Status Register defined in SMBPBI specification.",
+                    "readonly": true,
+                    "type": "array"
+                }
+            },
+            "required": [
+                "StatusRegister"
+            ],
+            "type": "object"
+        },
+        "FirmwareBuildType": {
+            "enum": [
+                "ProvisioningDebug",
+                "ProvisioningProduction",
+                "PlatformDebug",
+                "PlatformProduction",
+                "ProvisioningDevelopment",
+                "PlatformDevelopment"
+            ],
+            "enumDescriptions": {
+                "PlatformDebug": "The firmware doesn't include OTP provisioning software and is signed with debug keys.",
+                "PlatformDevelopment": "The firmware doesn't include OTP provisioning software and is signed with debug keys. The firmware also enables debug tools for the development.",
+                "PlatformProduction": "The firmware doesn't include OTP provisioning software and is signed with production keys.",
+                "ProvisioningDebug": "The firmware includes software to provision the debug OTP keys and is signed with debug keys.",
+                "ProvisioningDevelopment": "The firmware includes software to provision the debug OTP keys and is signed with debug keys. The firmware also enables debug tools for the development.",
+                "ProvisioningProduction": "The firmware includes software to provision the production OTP keys and is signed with production keys."
+            },
+            "enumVersionAdded": {
+                "PlatformDevelopment": "v1_1_0",
+                "ProvisioningDevelopment": "v1_1_0"
+            },
+            "type": "string"
+        },
+        "NSMRawCommand": {
+            "actionResponse": {
+                "$ref": "#/definitions/NSMRawCommandResponse"
+            },
+            "additionalProperties": false,
+            "description": "This action is used to invoke a raw command defined in the NVIDIA System Management (NSM) API Base Specification.",
+            "longDescription": "This action shall invoke a raw command defined in the NVIDIA System Management (NSM) API Base Specification.",
+            "parameters": {
+                "CommandCode": {
+                    "description": "Command code defined in the NVIDIA System Management (NSM) API Base Specification.",
+                    "longDescription": "This parameter shall contain the command code defined in the NVIDIA System Management (NSM) API Base Specification.",
+                    "requiredParameter": true,
+                    "type": "integer"
+                },
+                "Data": {
+                    "description": "Data field of the request payload defined in the NVIDIA System Management (NSM) API Base Specification.",
+                    "items": {
+                        "type": "integer"
+                    },
+                    "longDescription": "This parameter shall contain the data field of the request payload defined in the NVIDIA System Management (NSM) API Base Specification.",
+                    "type": "array"
+                },
+                "DataSizeBytes": {
+                    "description": "Data size of the request payload in bytes defined in the NVIDIA System Management (NSM) API Base Specification.",
+                    "longDescription": "This parameter shall contain the data size of the request payload in bytes defined in the NVIDIA System Management (NSM) API Base Specification.",
+                    "requiredParameter": true,
+                    "type": "integer"
+                },
+                "DeviceIdentificationId": {
+                    "description": "The device identification ID defined in the NVIDIA System Management (NSM) API Type 0 Specification.",
+                    "longDescription": "This parameter shall contain the device identification ID defined in the NVIDIA System Management (NSM) API Type 0 Specification.",
+                    "requiredParameter": true,
+                    "type": "integer"
+                },
+                "DeviceInstanceId": {
+                    "description": "The instance ID of the device defined in the NVIDIA System Management (NSM) API Type 0 Specification.",
+                    "longDescription": "This parameter shall contain the instance ID of the device defined in the NVIDIA System Management (NSM) API Type 0 Specification.",
+                    "type": "integer"
+                },
+                "IsLongRunning": {
+                    "description": "Indicates whether the operation for the command is completed asynchronously.",
+                    "longDescription": "This parameter shall indicate whether the operation for the command is completed asynchronously.",
+                    "type": "boolean"
+                },
+                "MessageType": {
+                    "description": "NVIDIA Message Type defined in the NVIDIA System Management (NSM) API Base Specification.",
+                    "longDescription": "This parameter shall contain the NVIDIA Message Type defined in the NVIDIA System Management (NSM) API Base Specification.",
+                    "requiredParameter": true,
+                    "type": "integer"
+                }
+            },
+            "patternProperties": {
+                "^([a-zA-Z_][a-zA-Z0-9_]*)?@(odata|Redfish|Message)\\.[a-zA-Z_][a-zA-Z0-9_]*$": {
+                    "description": "This property shall specify a valid odata or Redfish property.",
+                    "type": [
+                        "array",
+                        "boolean",
+                        "integer",
+                        "number",
+                        "null",
+                        "object",
+                        "string"
+                    ]
+                }
+            },
+            "properties": {
+                "target": {
+                    "description": "Link to invoke action",
+                    "format": "uri-reference",
+                    "type": "string"
+                },
+                "title": {
+                    "description": "Friendly action name",
+                    "type": "string"
+                }
+            },
+            "type": "object"
+        },
+        "NvidiaManager": {
+            "additionalProperties": false,
+            "patternProperties": {
+                "^([a-zA-Z_][a-zA-Z0-9_]*)?@(odata|Redfish|Message)\\.[a-zA-Z_][a-zA-Z0-9_]*$": {
+                    "description": "This property shall specify a valid odata or Redfish property.",
+                    "type": [
+                        "array",
+                        "boolean",
+                        "integer",
+                        "number",
+                        "null",
+                        "object",
+                        "string"
+                    ]
+                }
+            },
+            "properties": {
+                "AuthenticationTLSRequired": {
+                    "description": "An indication of whether authentication and TLS are required for the service provided by this manager.",
+                    "longDescription": "The value of this property shall indicate whether authentication and TLS are required for the service provided by this manager, where a value `false` shall indicate that the service does not require authentication and TLS for all resources.  The default value is `false`.  Once it is set to `true`, the service shall not allow this value to be overwritten.",
+                    "readonly": false,
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "FirmwareBuildType": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/definitions/FirmwareBuildType"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "The build type of the firmware associated with the manager.",
+                    "longDescription": "This property shall indicate the build type of the firmware associated with the manager.",
+                    "readonly": true
+                },
+                "OTPProvisioned": {
+                    "description": "An indication of whether OTP of the manager has been provisioned.",
+                    "longDescription": "This property shall indicate whether OTP of the manager has been provisioned.",
+                    "readonly": true,
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "PersistentStorageSettings": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/definitions/PersistentStorageSettings"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "The settings of persistent storage attached to this manager.",
+                    "longDescription": "The property shall contain the settings of persistent storage attached to this manager.",
+                    "versionAdded": "v1_2_0"
+                },
+                "RedundancyChannelUsed": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/definitions/RedundancySupportedResource"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "The settings of resources that allow client to use a redundancy channel to communicate.",
+                    "longDescription": "This property shall contain the settings of resources that allow client to use a redundancy channel to communicate."
+                },
+                "SMBPBIFencingPrivilege": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/definitions/SMBPBIFencingPrivilege"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "The SMBPBI fencing privilege.",
+                    "longDescription": "This property shall contain the SMBPBI fencing privilege.",
+                    "readonly": false
+                }
+            },
+            "type": "object"
+        },
+        "OOBRawCommandTargetType": {
+            "enum": [
+                "GPU",
+                "NVSwitch",
+                "Baseboard"
+            ],
+            "enumDescriptions": {
+                "Baseboard": "The target is Baseboard.",
+                "GPU": "The target is GPU.",
+                "NVSwitch": "The target is NVSwitch."
+            },
+            "type": "string"
+        },
+        "PersistentStorageSettings": {
+            "additionalProperties": false,
+            "patternProperties": {
+                "^([a-zA-Z_][a-zA-Z0-9_]*)?@(odata|Redfish|Message)\\.[a-zA-Z_][a-zA-Z0-9_]*$": {
+                    "description": "This property shall specify a valid odata or Redfish property.",
+                    "type": [
+                        "array",
+                        "boolean",
+                        "integer",
+                        "number",
+                        "null",
+                        "object",
+                        "string"
+                    ]
+                }
+            },
+            "properties": {
+                "Enabled": {
+                    "description": "An indication of whether the persistent storage is enabled.",
+                    "longDescription": "This property shall indicate whether the persistent storage is enabled.  The default value is `false`.  Once it is set to `true`, the service shall not allow this value to be overwritten.",
+                    "readonly": false,
+                    "type": "boolean",
+                    "versionAdded": "v1_2_0"
+                },
+                "Status": {
+                    "$ref": "http://redfish.dmtf.org/schemas/v1/Resource.json#/definitions/Status",
+                    "versionAdded": "v1_2_0"
+                }
+            },
+            "type": "object"
+        },
+        "RedundancySupportedResource": {
+            "additionalProperties": false,
+            "patternProperties": {
+                "^([a-zA-Z_][a-zA-Z0-9_]*)?@(odata|Redfish|Message)\\.[a-zA-Z_][a-zA-Z0-9_]*$": {
+                    "description": "This property shall specify a valid odata or Redfish property.",
+                    "type": [
+                        "array",
+                        "boolean",
+                        "integer",
+                        "number",
+                        "null",
+                        "object",
+                        "string"
+                    ]
+                }
+            },
+            "properties": {
+                "ComponentIntegrity": {
+                    "description": "Indicates whether the ComponentIntegrity resource is configured to use a redundancy channel.",
+                    "longDescription": "This property shall indicate whether the ComponentIntegrity resource is configured to use a redundancy channel.  The default shall be false.",
+                    "readonly": false,
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "UpdateService": {
+                    "description": "Indicates whether the UpdateService resource is configured to use a redundancy channel.",
+                    "longDescription": "This property shall indicate whether the UpdateService resource is configured to use a redundancy channel.  The default shall be false.",
+                    "readonly": false,
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                }
+            },
+            "type": "object"
+        },
+        "ResetToDefaults": {
+            "additionalProperties": false,
+            "description": "The reset action resets the manager settings to factory defaults as specified by NVIDIA.",
+            "longDescription": "This action shall reset the manager settings to factory defaults as specified by NVIDIA.  This action will delete all log entries and diagnostic data.",
+            "parameters": {},
+            "patternProperties": {
+                "^([a-zA-Z_][a-zA-Z0-9_]*)?@(odata|Redfish|Message)\\.[a-zA-Z_][a-zA-Z0-9_]*$": {
+                    "description": "This property shall specify a valid odata or Redfish property.",
+                    "type": [
+                        "array",
+                        "boolean",
+                        "integer",
+                        "number",
+                        "null",
+                        "object",
+                        "string"
+                    ]
+                }
+            },
+            "properties": {
+                "target": {
+                    "description": "Link to invoke action",
+                    "format": "uri-reference",
+                    "type": "string"
+                },
+                "title": {
+                    "description": "Friendly action name",
+                    "type": "string"
+                }
+            },
+            "type": "object"
+        },
+        "SMBPBIFencingPrivilege": {
+            "enum": [
+                "HMC",
+                "HostBMC",
+                "None"
+            ],
+            "enumDescriptions": {
+                "HMC": "HMC has SMBPBI privilege.",
+                "HostBMC": "Host BMC has SMBPBI privilege.",
+                "None": "No host has SMBPBI privilege."
+            },
+            "type": "string"
+        },
+        "SyncOOBRawCommand": {
+            "actionResponse": {
+                "$ref": "#/definitions/SyncOOBRawCommandResponse"
+            },
+            "additionalProperties": false,
+            "description": "This action is used to invoke a synchronous command defined in SMBPBI specification.",
+            "longDescription": "This action shall invoke a synchronous command defined in SMBPBI specification.",
+            "parameters": {
+                "Arg1": {
+                    "description": "Arg1 defined in SMBPBI specification.",
+                    "longDescription": "This parameter shall contain the Arg1 defined in SMBPBI specification.",
+                    "type": "string"
+                },
+                "Arg2": {
+                    "description": "Arg2 defined in SMBPBI specification.",
+                    "longDescription": "This parameter shall contain the Arg2 defined in SMBPBI specification.",
+                    "type": "string"
+                },
+                "DataIn": {
+                    "description": "Data-In defined in SMBPBI specification.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "longDescription": "This parameter shall contain the Data-In defined in SMBPBI specification.",
+                    "type": "array"
+                },
+                "ExtDataIn": {
+                    "description": "Extended Data arguments defined in SMBPBI specification.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "longDescription": "This parameter shall contain the Extended Data arguments defined in SMBPBI specification.",
+                    "type": "array"
+                },
+                "Opcode": {
+                    "description": "Opcode defined in SMBPBI specification.",
+                    "longDescription": "This parameter shall contain the Opcode defined in SMBPBI specification.",
+                    "requiredParameter": true,
+                    "type": "string"
+                },
+                "TargetInstanceId": {
+                    "description": "The instance ID of the target.",
+                    "longDescription": "This parameter shall contain the instance ID of the target.",
+                    "type": "integer"
+                },
+                "TargetType": {
+                    "$ref": "#/definitions/OOBRawCommandTargetType",
+                    "description": "The type of the target.",
+                    "longDescription": "This parameter shall contain the type of the target.",
+                    "requiredParameter": true
+                }
+            },
+            "patternProperties": {
+                "^([a-zA-Z_][a-zA-Z0-9_]*)?@(odata|Redfish|Message)\\.[a-zA-Z_][a-zA-Z0-9_]*$": {
+                    "description": "This property shall specify a valid odata or Redfish property.",
+                    "type": [
+                        "array",
+                        "boolean",
+                        "integer",
+                        "number",
+                        "null",
+                        "object",
+                        "string"
+                    ]
+                }
+            },
+            "properties": {
+                "target": {
+                    "description": "Link to invoke action",
+                    "format": "uri-reference",
+                    "type": "string"
+                },
+                "title": {
+                    "description": "Friendly action name",
+                    "type": "string"
+                }
+            },
+            "type": "object"
+        },
+        "SyncOOBRawCommandResponse": {
+            "additionalProperties": false,
+            "description": "The response from a synchronous raw command defined in SMBPBI specification.",
+            "longDescription": "This object shall contain the response from a synchronous raw command defined in SMBPBI specification.",
+            "patternProperties": {
+                "^([a-zA-Z_][a-zA-Z0-9_]*)?@(odata|Redfish|Message)\\.[a-zA-Z_][a-zA-Z0-9_]*$": {
+                    "description": "This property shall specify a valid odata or Redfish property.",
+                    "type": [
+                        "array",
+                        "boolean",
+                        "integer",
+                        "number",
+                        "null",
+                        "object",
+                        "string"
+                    ]
+                }
+            },
+            "properties": {
+                "DataOut": {
+                    "description": "Data-Out defined in SMBPBI specification.",
+                    "items": {
+                        "type": [
+                            "string",
+                            "null"
+                        ]
+                    },
+                    "longDescription": "This property shall contain the Data-Out defined in SMBPBI specification.",
+                    "readonly": true,
+                    "type": "array"
+                },
+                "ExtDataOut": {
+                    "description": "Extended Data-Out defined in SMBPBI specification.",
+                    "items": {
+                        "type": [
+                            "string",
+                            "null"
+                        ]
+                    },
+                    "longDescription": "This property shall contain the Extended Data-Out defined in SMBPBI specification.",
+                    "readonly": true,
+                    "type": "array"
+                },
+                "StatusRegister": {
+                    "description": "Status Register defined in SMBPBI specification.",
+                    "items": {
+                        "type": [
+                            "string",
+                            "null"
+                        ]
+                    },
+                    "longDescription": "This property shall contain the Status Register defined in SMBPBI specification.",
+                    "readonly": true,
+                    "type": "array"
+                }
+            },
+            "required": [
+                "StatusRegister"
+            ],
+            "type": "object"
+        }
+    },
+    "owningEntity": "NVIDIA",
+    "title": "#NvidiaManager.v1_2_0"
+}

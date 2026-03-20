@@ -1,0 +1,14 @@
+{
+    "@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/PSUCompliancePolicy",
+    "@odata.type": "#NvidiaPowerPolicy.v1_0_0.NvidiaPowerPolicy",
+    "Id": "PSUCompliancePolicy",
+    "Name": "PSU Overcurrent",
+    "Type": "Inclusive",
+    "Min": 100000,
+    "Max": 9223372036854775807,
+    "Unit": "Watts",
+    "DwellTime": "PT0.001S",
+    "Description": "PSU Compliance Policy",
+    "AutoDeassertPowerBrake": false,
+    "PolicyActions": "AssertPowerBrake"
+}

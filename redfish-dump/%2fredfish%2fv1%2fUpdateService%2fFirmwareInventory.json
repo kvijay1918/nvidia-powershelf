@@ -1,0 +1,35 @@
+{
+    "@odata.id": "/redfish/v1/UpdateService/FirmwareInventory",
+    "@odata.type": "#SoftwareInventoryCollection.SoftwareInventoryCollection",
+    "Members": [
+        {
+            "@odata.id": "/redfish/v1/UpdateService/FirmwareInventory/FW_PMC_0"
+        },
+        {
+            "@odata.id": "/redfish/v1/UpdateService/FirmwareInventory/FW_MCU_0"
+        },
+        {
+            "@odata.id": "/redfish/v1/UpdateService/FirmwareInventory/FW_PSU_1"
+        },
+        {
+            "@odata.id": "/redfish/v1/UpdateService/FirmwareInventory/FW_PSU_2"
+        },
+        {
+            "@odata.id": "/redfish/v1/UpdateService/FirmwareInventory/FW_PSU_3"
+        },
+        {
+            "@odata.id": "/redfish/v1/UpdateService/FirmwareInventory/FW_PSU_4"
+        },
+        {
+            "@odata.id": "/redfish/v1/UpdateService/FirmwareInventory/FW_PSU_5"
+        },
+        {
+            "@odata.id": "/redfish/v1/UpdateService/FirmwareInventory/FW_PSU_6"
+        },
+        {
+            "@odata.id": "/redfish/v1/UpdateService/FirmwareInventory/FW_ERoT_BMC"
+        }
+    ],
+    "Members@odata.count": 9,
+    "Name": "Software Inventory Collection"
+}

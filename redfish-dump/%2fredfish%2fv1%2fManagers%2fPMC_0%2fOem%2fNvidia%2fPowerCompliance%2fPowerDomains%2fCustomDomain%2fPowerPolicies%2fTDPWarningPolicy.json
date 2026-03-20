@@ -1,0 +1,13 @@
+{
+    "@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/PowerDomains/CustomDomain/PowerPolicies/TDPWarningPolicy",
+    "@odata.type": "#NvidiaPowerPolicy.v1_0_0.NvidiaPowerPolicy",
+    "Id": "TDPWarningPolicy",
+    "Name": "Rack TDP Warning",
+    "Type": "Inclusive",
+    "Min": 40000,
+    "Max": 41000,
+    "Unit": "Watts",
+    "DwellTime": "PT0.001S",
+    "AutoDeassertPowerBrake": false,
+    "PolicyActions": "SendEvent"
+}

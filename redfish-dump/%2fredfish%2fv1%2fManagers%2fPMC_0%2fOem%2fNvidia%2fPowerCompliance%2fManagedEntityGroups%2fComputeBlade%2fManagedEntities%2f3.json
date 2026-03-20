@@ -1,0 +1,11 @@
+{
+    "@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/ManagedEntityGroups/ComputeBlade/ManagedEntities/3",
+    "@odata.type": "#NvidiaManagedEntity.v1_0_0.NvidiaManagedEntity",
+    "Id": "3",
+    "Name": "ComputeBlade Managed Entity 3",
+    "TransportProtocol": "UDP",
+    "IPv4Address": {
+        "Address": "10.0.0.3"
+    },
+    "Port": 15000
+}

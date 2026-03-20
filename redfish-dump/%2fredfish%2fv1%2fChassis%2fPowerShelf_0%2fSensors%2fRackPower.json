@@ -1,0 +1,30 @@
+{
+    "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/RackPower",
+    "@odata.type": "#Sensor.v1_2_0.Sensor",
+    "Id": "RackPower",
+    "Name": "Total Rack Power Consumption",
+    "Status": {
+        "State": "Enabled",
+        "Health": "OK"
+    },
+    "PhysicalContext": "PowerSubsystem",
+    "Implementation": "Synthesized",
+    "Reading": 150000,
+    "ReadingUnits": "W",
+    "ReadingType": "Power",
+    "RelatedItem": [
+        {
+            "@odata.id": "/redfish/v1/Chassis/PowerShelf_0"
+        }
+    ],
+    "Thresholds": {
+        "UpperCritical": {
+            "Reading": 190000,
+            "Activation": "Increasing"
+        },
+        "UpperCaution": {
+            "Reading": 180000,
+            "Activation": "Increasing"
+        }
+    }
+}

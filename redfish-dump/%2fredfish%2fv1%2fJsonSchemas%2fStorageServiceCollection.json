@@ -1,0 +1,18 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#JsonSchemaFile.JsonSchemaFile",
+    "@odata.id": "/redfish/v1/JsonSchemas/StorageServiceCollection",
+    "@odata.type": "#JsonSchemaFile.v1_1_4.JsonSchemaFile",
+    "Description": "StorageServiceCollection schema",
+    "Id": "StorageServiceCollection",
+    "Languages": [
+        "en"
+    ],
+    "Location": [
+        {
+            "Language": "en",
+            "Uri": "/redfish/v1/JsonSchemas/StorageServiceCollection/StorageServiceCollection.json"
+        }
+    ],
+    "Name": "StorageServiceCollection schema",
+    "Schema": "StorageServiceCollection.StorageServiceCollection"
+}

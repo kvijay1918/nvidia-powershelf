@@ -1,0 +1,18 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#JsonSchemaFile.JsonSchemaFile",
+    "@odata.id": "/redfish/v1/JsonSchemas/NvidiaPscState",
+    "@odata.type": "#JsonSchemaFile.v1_1_4.JsonSchemaFile",
+    "Description": "NvidiaPscState schema",
+    "Id": "NvidiaPscState",
+    "Languages": [
+        "en"
+    ],
+    "Location": [
+        {
+            "Language": "en",
+            "Uri": "/redfish/v1/JsonSchemas/NvidiaPscState/NvidiaPscState.json"
+        }
+    ],
+    "Name": "NvidiaPscState schema",
+    "Schema": "NvidiaPscState.NvidiaPscState"
+}

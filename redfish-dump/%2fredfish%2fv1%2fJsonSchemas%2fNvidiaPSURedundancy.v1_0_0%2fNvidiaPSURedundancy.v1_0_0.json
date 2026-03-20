@@ -1,0 +1,105 @@
+{
+    "$id": "/schemas/v1/JsonSchemas/NvidiaPSURedundancy.v1_0_0.json",
+    "$ref": "#/definitions/NvidiaPSURedundancy",
+    "$schema": "http://redfish.dmtf.org/schemas/v1/redfish-schema-v1.json",
+    "copyright": "Copyright 2021-2024 NVIDIA. For the full NVIDIA copyright policy, see LICENSE.md",
+    "definitions": {
+        "NvidiaPSURedundancy": {
+            "additionalProperties": false,
+            "description": "The PSU Redundancy settings used to calculate Max Power for the rack.",
+            "longDescription": "This resource shall represent the PSU Redundancy settings used to calculate the Max Power that the rack should support and used to program the MaxEdpDomain settings as well as the Modify Power Limit Configuration setting.",
+            "patternProperties": {
+                "^([a-zA-Z_][a-zA-Z0-9_]*)?@(odata|Redfish|Message)\\.[a-zA-Z_][a-zA-Z0-9_]*$": {
+                    "description": "This property shall specify a valid odata or Redfish property.",
+                    "type": [
+                        "array",
+                        "boolean",
+                        "integer",
+                        "number",
+                        "null",
+                        "object",
+                        "string"
+                    ]
+                }
+            },
+            "properties": {
+                "@odata.context": {
+                    "$ref": "http://redfish.dmtf.org/schemas/v1/odata-v4.json#/definitions/context"
+                },
+                "@odata.etag": {
+                    "$ref": "http://redfish.dmtf.org/schemas/v1/odata-v4.json#/definitions/etag"
+                },
+                "@odata.id": {
+                    "$ref": "http://redfish.dmtf.org/schemas/v1/odata-v4.json#/definitions/id"
+                },
+                "@odata.type": {
+                    "$ref": "http://redfish.dmtf.org/schemas/v1/odata-v4.json#/definitions/type"
+                },
+                "Description": {
+                    "anyOf": [
+                        {
+                            "$ref": "http://redfish.dmtf.org/schemas/v1/Resource.json#/definitions/Description"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "readonly": true
+                },
+                "Id": {
+                    "$ref": "http://redfish.dmtf.org/schemas/v1/Resource.json#/definitions/Id",
+                    "readonly": true
+                },
+                "MaxNumSupported": {
+                    "description": "The maximum number of PSUs supported per Power Shelf.",
+                    "longDescription": "This property shall indicate the maximum number of PSUs supported per Power Shelf.",
+                    "readonly": true,
+                    "type": "string"
+                },
+                "MinNumNeeded": {
+                    "description": "The minimum number of PSUs needed per Power Shelf.",
+                    "longDescription": "This property shall indicate the minimum number of PSUs needed per Power Shelf.",
+                    "readonly": true,
+                    "type": "string"
+                },
+                "Name": {
+                    "$ref": "http://redfish.dmtf.org/schemas/v1/Resource.json#/definitions/Name",
+                    "readonly": true
+                },
+                "Oem": {
+                    "$ref": "http://redfish.dmtf.org/schemas/v1/Resource.json#/definitions/Oem",
+                    "description": "The OEM extension property.",
+                    "longDescription": "This property shall contain the OEM extensions.  All values for properties that this object contains shall conform to the Redfish Specification-described requirements."
+                },
+                "RedundancySetting": {
+                    "$ref": "#/definitions/RedundancyType",
+                    "description": "The PSU redundancy setting for the rack.",
+                    "longDescription": "This property shall indicate the PSU redundancy setting for the rack, where redundancy is relative to the PSUs in each of the PowerShelves.",
+                    "readonly": false
+                }
+            },
+            "required": [
+                "@odata.id",
+                "@odata.type",
+                "Id",
+                "Name"
+            ],
+            "type": "object"
+        },
+        "RedundancyType": {
+            "enum": [
+                "NoRedundancy",
+                "NPlusOne",
+                "NPlusN"
+            ],
+            "enumDescriptions": {
+                "NPlusN": "N+N redundancy for PSUs in Power Shelves.",
+                "NPlusOne": "N+1 redundancy for PSUs in Power Shelves.",
+                "NoRedundancy": "No redundancy for PSUs in Power Shelves."
+            },
+            "type": "string"
+        }
+    },
+    "owningEntity": "NVIDIA",
+    "title": "#NvidiaPSURedundancy.v1_0_0.NvidiaPSURedundancy"
+}

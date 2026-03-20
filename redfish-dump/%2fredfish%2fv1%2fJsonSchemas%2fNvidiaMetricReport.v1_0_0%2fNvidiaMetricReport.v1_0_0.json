@@ -1,0 +1,47 @@
+{
+    "$id": "/schemas/v1/JsonSchemas/NvidiaMetricReport.v1_0_0.json",
+    "$schema": "http://redfish.dmtf.org/schemas/v1/redfish-schema-v1.json",
+    "copyright": "Copyright 2021-2024 NVIDIA. For the full NVIDIA copyright policy, see LICENSE.md",
+    "definitions": {
+        "NvidiaMetricReport": {
+            "additionalProperties": false,
+            "patternProperties": {
+                "^([a-zA-Z_][a-zA-Z0-9_]*)?@(odata|Redfish|Message)\\.[a-zA-Z_][a-zA-Z0-9_]*$": {
+                    "description": "This property shall specify a valid odata or Redfish property.",
+                    "type": [
+                        "array",
+                        "boolean",
+                        "integer",
+                        "number",
+                        "null",
+                        "object",
+                        "string"
+                    ]
+                }
+            },
+            "properties": {
+                "MetricValueStale": {
+                    "description": "An indication whether the reading of MetricValue is stale.",
+                    "longDescription": "This property shall indicate whether the reading of MetricValue is stale, where a value `true` shall indicate that the reading of MetricValue is no longer updated within the interval specified in the SensingIntervalMilliseconds property.",
+                    "readonly": true,
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "SensingIntervalMilliseconds": {
+                    "description": "The time interval between when the reading of MetricValue is updated in milliseconds.",
+                    "longDescription": "This property shall specify the time interval between when the reading of MetricValue is updated in milliseconds.",
+                    "readonly": true,
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                }
+            },
+            "type": "object"
+        }
+    },
+    "owningEntity": "NVIDIA",
+    "title": "#NvidiaMetricReport.v1_0_0"
+}

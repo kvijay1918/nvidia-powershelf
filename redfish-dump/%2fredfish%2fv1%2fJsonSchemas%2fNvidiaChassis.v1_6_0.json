@@ -1,0 +1,18 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#JsonSchemaFile.JsonSchemaFile",
+    "@odata.id": "/redfish/v1/JsonSchemas/NvidiaChassis.v1_6_0",
+    "@odata.type": "#JsonSchemaFile.v1_1_4.JsonSchemaFile",
+    "Description": "NvidiaChassis.v1_6_0 schema",
+    "Id": "NvidiaChassis.v1_6_0",
+    "Languages": [
+        "en"
+    ],
+    "Location": [
+        {
+            "Language": "en",
+            "Uri": "/redfish/v1/JsonSchemas/NvidiaChassis.v1_6_0/NvidiaChassis.v1_6_0.json"
+        }
+    ],
+    "Name": "NvidiaChassis.v1_6_0 schema",
+    "Schema": "NvidiaChassis.v1_6_0.NvidiaChassis"
+}

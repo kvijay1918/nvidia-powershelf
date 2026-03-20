@@ -1,0 +1,73 @@
+{
+    "@odata.id": "/redfish/v1/Managers/PMC_0",
+    "@odata.type": "#Manager.v1_16_0.Manager",
+    "Actions": {
+        "#Manager.Reset": {
+            "@Redfish.ActionInfo": "/redfish/v1/Managers/PMC_0/ResetActionInfo",
+            "target": "/redfish/v1/Managers/PMC_0/Actions/Manager.Reset"
+        },
+        "#Manager.ResetToDefaults": {
+            "ResetType@Redfish.AllowableValues": [
+                "ResetAll"
+            ],
+            "target": "/redfish/v1/Managers/PMC_0/Actions/Manager.ResetToDefaults"
+        }
+    },
+    "DateTime": "2024-05-02T19:55:13+00:00",
+    "DateTimeLocalOffset": "+00:00",
+    "Description": "Baseboard Management Controller",
+    "EthernetInterfaces": {
+        "@odata.id": "/redfish/v1/Managers/PMC_0/EthernetInterfaces"
+    },
+    "FirmwareVersion": "GB200-NVL-24.05-1",
+    "GraphicalConsole": {
+        "ConnectTypesSupported": [
+            "KVMIP"
+        ],
+        "MaxConcurrentSessions": 4,
+        "ServiceEnabled": true
+    },
+    "HostInterfaces": {
+        "@odata.id": "/redfish/v1/Managers/PMC_0/HostInterfaces"
+    },
+    "Id": "PMC_0",
+    "LastResetTime": "2024-05-01T14:17:19+00:00",
+    "LogServices": {
+        "@odata.id": "/redfish/v1/Managers/PMC_0/LogServices"
+    },
+    "ManagerType": "RackManager",
+    "Model": "OpenBmc",
+    "Name": "Rack Power Compliance Manager",
+    "NetworkProtocol": {
+        "@odata.id": "/redfish/v1/Managers/PMC_0/NetworkProtocol"
+    },
+    "Oem": {
+		"Nvidia": {
+			"@odata.type": "#NvidiaManager.v1_6_0.NvidiaManager",
+			"PowerCompliance": {
+				"@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance"
+			}
+		}
+	},
+    "PowerState": "On",
+    "SerialConsole": {
+        "ConnectTypesSupported": [
+            "IPMI",
+            "SSH"
+        ],
+        "MaxConcurrentSessions": 15,
+        "ServiceEnabled": true
+    },
+    "ServiceEntryPointUUID": "fbdc864f-7e3d-4eca-be84-cb0e5d03d067",
+    "ServiceIdentification": "Example Service Identification String",
+    "Status": {
+        "Conditions": [],
+        "Health": "OK",
+        "HealthRollup": "OK",
+        "State": "Enabled"
+    },
+    "UUID": "99071a3a-3318-4d0d-aa63-0575dc0cfd2f",
+    "VirtualMedia": {
+        "@odata.id": "/redfish/v1/Managers/PMC_0/VirtualMedia"
+    }
+}

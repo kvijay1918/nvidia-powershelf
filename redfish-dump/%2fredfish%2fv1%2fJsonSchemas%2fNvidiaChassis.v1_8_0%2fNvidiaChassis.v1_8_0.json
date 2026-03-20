@@ -1,0 +1,598 @@
+{
+    "$id": "/schemas/v1/JsonSchemas/NvidiaChassis.v1_8_0.json",
+    "$schema": "http://redfish.dmtf.org/schemas/v1/redfish-schema-v1.json",
+    "copyright": "Copyright 2021-2024 NVIDIA. For the full NVIDIA copyright policy, see LICENSE.md",
+    "definitions": {
+        "AuxPowerReset": {
+            "additionalProperties": false,
+            "description": "This action is used to manage and reset auxiliary power modules or power paths without shutting down the main system power, as specified by NVIDIA.",
+            "longDescription": "This action is used to manage and reset auxiliary power modules or power paths without shutting down the main system power, as specified by NVIDIA.",
+            "parameters": {
+                "ResetType": {
+                    "$ref": "#/definitions/AuxPowerResetType",
+                    "description": "The type of auxiliary power reset.",
+                    "longDescription": "This parameter shall contain the type of auxiliary power reset.",
+                    "requiredParameter": true
+                }
+            },
+            "patternProperties": {
+                "^([a-zA-Z_][a-zA-Z0-9_]*)?@(odata|Redfish|Message)\\.[a-zA-Z_][a-zA-Z0-9_]*$": {
+                    "description": "This property shall specify a valid odata or Redfish property.",
+                    "type": [
+                        "array",
+                        "boolean",
+                        "integer",
+                        "number",
+                        "null",
+                        "object",
+                        "string"
+                    ]
+                }
+            },
+            "properties": {
+                "target": {
+                    "description": "Link to invoke action",
+                    "format": "uri-reference",
+                    "type": "string"
+                },
+                "title": {
+                    "description": "Friendly action name",
+                    "type": "string"
+                }
+            },
+            "type": "object",
+            "versionAdded": "v1_6_0"
+        },
+        "AuxPowerResetType": {
+            "enum": [
+                "AuxPowerCycle"
+            ],
+            "enumDescriptions": {
+                "AuxPowerCycle": "Perform auxiliary power reset."
+            },
+            "type": "string"
+        },
+        "BackgroundCopyStatus": {
+            "enum": [
+                "Pending",
+                "InProgress",
+                "Completed",
+                "Failed"
+            ],
+            "enumDescriptions": {
+                "Completed": "Background copy is completed.  This value shall represent that the background copy operation is completed successfully.",
+                "Failed": "Background copy has failed.  This value shall represent that the background copy operation has failed.",
+                "InProgress": "Background copy is in progress.  This value shall represent that the background copy operation is in progress.",
+                "Pending": "No background copy is in progress.  This value shall represent that the background copy operation is pending and has not yet begun to execute."
+            },
+            "enumVersionAdded": {
+                "Failed": "v1_7_0"
+            },
+            "type": "string"
+        },
+        "BootProtectedDevice": {
+            "additionalProperties": false,
+            "description": "This action is used to send an ap boot signal when manual boot is enabled.",
+            "longDescription": "This action shall send an ap boot signal when manual boot is enabled.",
+            "parameters": {},
+            "patternProperties": {
+                "^([a-zA-Z_][a-zA-Z0-9_]*)?@(odata|Redfish|Message)\\.[a-zA-Z_][a-zA-Z0-9_]*$": {
+                    "description": "This property shall specify a valid odata or Redfish property.",
+                    "type": [
+                        "array",
+                        "boolean",
+                        "integer",
+                        "number",
+                        "null",
+                        "object",
+                        "string"
+                    ]
+                }
+            },
+            "properties": {
+                "target": {
+                    "description": "Link to invoke action",
+                    "format": "uri-reference",
+                    "type": "string"
+                },
+                "title": {
+                    "description": "Friendly action name",
+                    "type": "string"
+                }
+            },
+            "type": "object",
+            "versionAdded": "v1_8_0"
+        },
+        "NvidiaCBCChassis": {
+            "additionalProperties": false,
+            "patternProperties": {
+                "^([a-zA-Z_][a-zA-Z0-9_]*)?@(odata|Redfish|Message)\\.[a-zA-Z_][a-zA-Z0-9_]*$": {
+                    "description": "This property shall specify a valid odata or Redfish property.",
+                    "type": [
+                        "array",
+                        "boolean",
+                        "integer",
+                        "number",
+                        "null",
+                        "object",
+                        "string"
+                    ]
+                }
+            },
+            "properties": {
+                "ChassisPhysicalSlotNumber": {
+                    "description": "Indicates the chassis physical slot Number of the compute tray.",
+                    "longDescription": "This property shall indicate the chassis physical slot Number of the compute tray.",
+                    "readonly": true,
+                    "type": [
+                        "integer",
+                        "null"
+                    ],
+                    "versionAdded": "v1_4_0"
+                },
+                "ComputeTrayIndex": {
+                    "description": "Indicates the compute tray index within the chassis.",
+                    "longDescription": "This property shall indicate the compute tray index within the chassis.",
+                    "readonly": true,
+                    "type": [
+                        "integer",
+                        "null"
+                    ],
+                    "versionAdded": "v1_4_0"
+                },
+                "RevisionId": {
+                    "description": "Indicates the revision of the cable cartridge backplane FRU data information.",
+                    "longDescription": "This property shall indicate the revision of the cable cartridge backplane FRU data information.",
+                    "readonly": true,
+                    "type": [
+                        "integer",
+                        "null"
+                    ],
+                    "versionAdded": "v1_4_0"
+                },
+                "TopologyId": {
+                    "description": "Indicates the topology of the chassis.",
+                    "longDescription": "This property shall indicate the topology of the chassis.",
+                    "readonly": true,
+                    "type": [
+                        "integer",
+                        "null"
+                    ],
+                    "versionAdded": "v1_4_0"
+                }
+            },
+            "type": "object"
+        },
+        "NvidiaChassis": {
+            "additionalProperties": false,
+            "patternProperties": {
+                "^([a-zA-Z_][a-zA-Z0-9_]*)?@(odata|Redfish|Message)\\.[a-zA-Z_][a-zA-Z0-9_]*$": {
+                    "description": "This property shall specify a valid odata or Redfish property.",
+                    "type": [
+                        "array",
+                        "boolean",
+                        "integer",
+                        "number",
+                        "null",
+                        "object",
+                        "string"
+                    ]
+                }
+            },
+            "properties": {
+                "AutomaticBackgroundCopyEnabled": {
+                    "description": "An indication whether automatic copy policy is enabled for this ERoT.",
+                    "longDescription": "This property shall indicate whether automatic copy policy is enabled for this ERoT.",
+                    "readonly": false,
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "BackgroundCopyStatus": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/definitions/BackgroundCopyStatus"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "The status of background copy operation as indicated by this ERoT.",
+                    "longDescription": "This property shall contain the status of background copy operation as indicated by this ERoT.",
+                    "readonly": true
+                },
+                "ComponentsProtected": {
+                    "description": "An array of links to resources that this component provides integrity protection.",
+                    "items": {
+                        "$ref": "http://redfish.dmtf.org/schemas/v1/odata-v4.json#/definitions/idRef"
+                    },
+                    "longDescription": "This property shall contain an array of links to resources that this component provides integrity protection.",
+                    "readonly": true,
+                    "type": "array"
+                },
+                "ComponentsProtected@odata.count": {
+                    "$ref": "http://redfish.dmtf.org/schemas/v1/odata-v4.json#/definitions/count"
+                },
+                "DebugToken": {
+                    "$ref": "/schemas/v1/NvidiaDebugToken.json#/definitions/NvidiaDebugToken",
+                    "description": "The link to the debug token resource for this component.",
+                    "longDescription": "This property shall contain a link to a resource of type `NvidiaDebugToken`.",
+                    "readonly": true,
+                    "versionAdded": "v1_3_0"
+                },
+                "HardwareWriteProtectEnable": {
+                    "description": "An indication whether the hardware write protection control is active.",
+                    "longDescription": "This property shall indicate the hardware write protection control status, where a value `true` shall indicate that the hardware write protection control is active.",
+                    "readonly": false,
+                    "type": [
+                        "boolean",
+                        "null"
+                    ],
+                    "versionAdded": "v1_4_0"
+                },
+                "HardwareWriteProtected": {
+                    "description": "An indication whether the hardware write protection jumper is present.",
+                    "longDescription": "This property shall indicate the hardware write protection jumper status, where a value `true` shall indicate that the hardware write protection jumper is present, and all requests for software write protection will be ignored.",
+                    "readonly": true,
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "HardwareWriteProtectedControl": {
+                    "description": "An indication whether the hardware write protection is enabled.",
+                    "longDescription": "This property shall indicate the status of WP_HW_CTRL_N, where a value `true` shall indicate that the status of WP_HW_CTRL_N is enabled, and all requests for software write protection will be ignored.",
+                    "readonly": true,
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "InbandUpdatePolicyEnabled": {
+                    "description": "An indication whether inband update policy is enabled by this ERoT.",
+                    "longDescription": "This property shall indicate whether inband update policy is enabled by this ERoT.  If `false`, inband update policy is disabled, meaning both AP_FW and EC_FW are not allowed to update from the host.",
+                    "readonly": false,
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "PCIeReferenceClockCount": {
+                    "description": "The number of PCIe reference clock and reset pairs on this baseboard.",
+                    "longDescription": "This property shall contain the number of PCIe reference clock and reset pairs on this baseboard.",
+                    "readonly": true,
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "PartNumber": {
+                    "description": "The chassis part number.",
+                    "longDescription": "This property shall contain the chassis part number that allows partners to populate.",
+                    "readonly": false,
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "Policies": {
+                    "anyOf": [
+                        {
+                            "$ref": "/schemas/v1/NvidiaPolicyCollection.json#/definitions/NvidiaPolicyCollection"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "The link to the collection of policies for this chassis.",
+                    "longDescription": "This property shall contain a link to a resource collection of type NvidiaPolicyCollection.",
+                    "readonly": true,
+                    "versionAdded": "v1_6_0"
+                },
+                "SerialNumber": {
+                    "description": "The chassis serial number.",
+                    "longDescription": "This property shall contain the chassis serial number that allows partners to populate.",
+                    "readonly": false,
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "StaticPowerHint": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/definitions/StaticPowerHint"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "Static Power Hint calculator.",
+                    "longDescription": "Static Power Hint calculator for querying TDP of CPU to setting it ahead of running the application.",
+                    "versionAdded": "v1_1_0"
+                }
+            },
+            "type": "object"
+        },
+        "NvidiaRoTChassis": {
+            "additionalProperties": false,
+            "patternProperties": {
+                "^([a-zA-Z_][a-zA-Z0-9_]*)?@(odata|Redfish|Message)\\.[a-zA-Z_][a-zA-Z0-9_]*$": {
+                    "description": "This property shall specify a valid odata or Redfish property.",
+                    "type": [
+                        "array",
+                        "boolean",
+                        "integer",
+                        "number",
+                        "null",
+                        "object",
+                        "string"
+                    ]
+                }
+            },
+            "properties": {
+                "AutomaticBackgroundCopyEnabled": {
+                    "description": "An indication whether automatic copy policy is enabled for this ERoT.",
+                    "longDescription": "This property shall indicate whether automatic copy policy is enabled for this ERoT.",
+                    "readonly": false,
+                    "type": [
+                        "boolean",
+                        "null"
+                    ],
+                    "versionAdded": "v1_2_0"
+                },
+                "BackgroundCopyStatus": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/definitions/BackgroundCopyStatus"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "The status of background copy operation as indicated by this ERoT.",
+                    "longDescription": "This property shall contain the status of background copy operation as indicated by this ERoT.",
+                    "readonly": true,
+                    "versionAdded": "v1_2_0"
+                },
+                "ComponentsProtected": {
+                    "description": "An array of links to resources that this component provides integrity protection.",
+                    "items": {
+                        "$ref": "http://redfish.dmtf.org/schemas/v1/odata-v4.json#/definitions/idRef"
+                    },
+                    "longDescription": "This property shall contain an array of links to resources that this component provides integrity protection.",
+                    "readonly": true,
+                    "type": "array",
+                    "versionAdded": "v1_2_0"
+                },
+                "ComponentsProtected@odata.count": {
+                    "$ref": "http://redfish.dmtf.org/schemas/v1/odata-v4.json#/definitions/count"
+                },
+                "InbandUpdatePolicyEnabled": {
+                    "description": "An indication whether inband update policy is enabled by this ERoT.",
+                    "longDescription": "This property shall indicate whether inband update policy is enabled by this ERoT.  If `false`, inband update policy is disabled, meaning both AP_FW and EC_FW are not allowed to update from the host.",
+                    "readonly": false,
+                    "type": [
+                        "boolean",
+                        "null"
+                    ],
+                    "versionAdded": "v1_2_0"
+                },
+                "IrreversibleConfigEnabled": {
+                    "description": "Indicates the irreversible configuration state.",
+                    "longDescription": "This property shall indicate the irreversible configuration state. If `true`, it is enabled. If `false`, it is disabled and configurations cannot be updated in the hardware or EFUSE.",
+                    "readonly": true,
+                    "type": [
+                        "boolean",
+                        "null"
+                    ],
+                    "versionAdded": "v1_3_0"
+                },
+                "ManualBootModeEnabled": {
+                    "description": "An indication that the AP will be held in reset until the BootProtectedDevice action is executed.",
+                    "longDescription": "This property shall indicate that the BootProtectedDevice action is required to boot the device behind the ERoT. Default state is false.",
+                    "readonly": false,
+                    "type": [
+                        "boolean",
+                        "null"
+                    ],
+                    "versionAdded": "v1_5_0"
+                },
+                "RoTProtectedComponents": {
+                    "$ref": "/schemas/v1/NvidiaRoTProtectedComponentCollection.json#/definitions/NvidiaRoTProtectedComponentCollection",
+                    "description": "The link to the collection of protected comonents associated with this RoT.",
+                    "longDescription": "This property shall contain a link to a resource collection of type `NvidiaRoTProtectedComponentCollection`.",
+                    "readonly": true,
+                    "versionAdded": "v1_3_0"
+                }
+            },
+            "type": "object"
+        },
+        "StaticPowerHint": {
+            "additionalProperties": false,
+            "patternProperties": {
+                "^([a-zA-Z_][a-zA-Z0-9_]*)?@(odata|Redfish|Message)\\.[a-zA-Z_][a-zA-Z0-9_]*$": {
+                    "description": "This property shall specify a valid odata or Redfish property.",
+                    "type": [
+                        "array",
+                        "boolean",
+                        "integer",
+                        "number",
+                        "null",
+                        "object",
+                        "string"
+                    ]
+                }
+            },
+            "properties": {
+                "CpuClockFrequencyHz": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/definitions/StaticPowerHintInput"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "The CPU clock frequency parameter for this estimation.",
+                    "longDescription": "This property shall specify the CPU clock frequency parameter for this estimation.",
+                    "versionAdded": "v1_1_0"
+                },
+                "PowerEstimationWatts": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/definitions/StaticPowerHintOutput"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "Estimated power in Watts.",
+                    "longDescription": "This property shall specify the result of estimated power in Watts.",
+                    "versionAdded": "v1_1_0"
+                },
+                "TemperatureCelsius": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/definitions/StaticPowerHintInput"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "The temperature parameter for this estimation.",
+                    "longDescription": "This property shall specify the temperature parameter for this estimation.",
+                    "versionAdded": "v1_1_0"
+                },
+                "WorkloadFactor": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/definitions/StaticPowerHintInput"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "The workload factor parameter for this estimation.",
+                    "longDescription": "This property shall specify the workload factor parameter for this estimation.",
+                    "versionAdded": "v1_1_0"
+                }
+            },
+            "type": "object"
+        },
+        "StaticPowerHintInput": {
+            "additionalProperties": false,
+            "patternProperties": {
+                "^([a-zA-Z_][a-zA-Z0-9_]*)?@(odata|Redfish|Message)\\.[a-zA-Z_][a-zA-Z0-9_]*$": {
+                    "description": "This property shall specify a valid odata or Redfish property.",
+                    "type": [
+                        "array",
+                        "boolean",
+                        "integer",
+                        "number",
+                        "null",
+                        "object",
+                        "string"
+                    ]
+                }
+            },
+            "properties": {
+                "AllowableMax": {
+                    "description": "Maximum allowable input value.",
+                    "longDescription": "This property shall specify the maximum allowable input value.",
+                    "readonly": true,
+                    "type": [
+                        "number",
+                        "null"
+                    ],
+                    "versionAdded": "v1_1_0"
+                },
+                "AllowableMin": {
+                    "description": "Minimum allowable input value.",
+                    "longDescription": "This property shall specify the minimum allowable input value.",
+                    "readonly": true,
+                    "type": [
+                        "number",
+                        "null"
+                    ],
+                    "versionAdded": "v1_1_0"
+                },
+                "SetPoint": {
+                    "description": "The input value for this estimation.",
+                    "longDescription": "This property shall specify the input value for this estimation.",
+                    "readonly": false,
+                    "type": [
+                        "number",
+                        "null"
+                    ],
+                    "versionAdded": "v1_1_0"
+                }
+            },
+            "type": "object"
+        },
+        "StaticPowerHintOutput": {
+            "additionalProperties": false,
+            "patternProperties": {
+                "^([a-zA-Z_][a-zA-Z0-9_]*)?@(odata|Redfish|Message)\\.[a-zA-Z_][a-zA-Z0-9_]*$": {
+                    "description": "This property shall specify a valid odata or Redfish property.",
+                    "type": [
+                        "array",
+                        "boolean",
+                        "integer",
+                        "number",
+                        "null",
+                        "object",
+                        "string"
+                    ]
+                }
+            },
+            "properties": {
+                "Reading": {
+                    "description": "Estimated power consumption in Watts.",
+                    "longDescription": "This property shall specify the estimated power consumption in Watts.",
+                    "readonly": true,
+                    "type": [
+                        "number",
+                        "null"
+                    ],
+                    "versionAdded": "v1_1_0"
+                },
+                "State": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/definitions/StaticPowerHintOutputState"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "Indicating the power value is valid.",
+                    "longDescription": "This property shall indicate whether the value of power estimation is valid or not.",
+                    "readonly": true,
+                    "versionAdded": "v1_1_0"
+                }
+            },
+            "type": "object"
+        },
+        "StaticPowerHintOutputState": {
+            "enum": [
+                "Completed",
+                "InProgress",
+                "Failed",
+                "InvalidArgument",
+                "Invalid"
+            ],
+            "enumDescriptions": {
+                "Completed": "The power estimate request is completed",
+                "Failed": "The power estimate request is failed",
+                "InProgress": "The power estimate request is in progress",
+                "Invalid": "The output reading is invalid",
+                "InvalidArgument": "The input arguments are invalid"
+            },
+            "type": "string"
+        }
+    },
+    "owningEntity": "NVIDIA",
+    "title": "#NvidiaChassis.v1_8_0"
+}

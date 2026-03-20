@@ -1,0 +1,71 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#EventService.EventService",
+    "@odata.id": "/redfish/v1/EventService",
+    "@odata.type": "#EventService.v1_7_2.EventService",
+    "Actions": {
+        "#EventService.SubmitTestEvent": {
+            "@Redfish.ActionInfo": "/redfish/v1/EventService/SubmitTestEventActionInfo",
+            "target": "/redfish/v1/EventService/Actions/EventService.SubmitTestEvent"
+        }
+    },
+    "DeliveryRetryAttempts": 3,
+    "DeliveryRetryIntervalSeconds": 30,
+    "Description": "Event Service",
+    "EventFormatTypes": [
+        "Event",
+        "MetricReport"
+    ],
+    "Id": "EventService",
+    "IncludeOriginOfConditionSupported": true,
+    "Name": "Event Service",
+    "RegistryPrefixes": [
+        "Base",
+        "OpenBMC",
+        "TaskEvent",
+        "ResourceEvent",
+        "Security",
+        "IPMI",
+        "SyncAgent",
+        "Task",
+        "EventLog",
+        "HttpStatus"
+    ],
+    "ResourceTypes": [
+        "Task",
+        "AccountService",
+        "ManagerAccount",
+        "SessionService",
+        "EventService",
+        "UpdateService",
+        "Chassis",
+        "Managers",
+        "CertificateService",
+        "TelemetryService",
+        "TaskService"
+    ],
+    "SMTP": {
+        "Authentication": "None",
+        "ConnectionProtocol": "None",
+        "Password": null,
+        "Port": 25,
+        "ServiceEnabled": false
+    },
+    "SSEFilterPropertiesSupported": {
+        "EventFormatType": true,
+        "MessageId": true,
+        "MetricReportDefinition": true,
+        "OriginResource": false,
+        "RegistryPrefix": true,
+        "ResourceType": false,
+        "SubordinateResources": false
+    },
+    "ServerSentEventUri": "/redfish/v1/EventService/SSE",
+    "ServiceEnabled": true,
+    "Status": {
+        "State": "Enabled"
+    },
+    "SubordinateResourcesSupported": false,
+    "Subscriptions": {
+        "@odata.id": "/redfish/v1/EventService/Subscriptions"
+    }
+}

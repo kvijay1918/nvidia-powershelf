@@ -1,0 +1,18 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#JsonSchemaFile.JsonSchemaFile",
+    "@odata.id": "/redfish/v1/JsonSchemas/NvidiaPowerComplianceManager",
+    "@odata.type": "#JsonSchemaFile.v1_1_4.JsonSchemaFile",
+    "Description": "NvidiaPowerComplianceManager schema",
+    "Id": "NvidiaPowerComplianceManager",
+    "Languages": [
+        "en"
+    ],
+    "Location": [
+        {
+            "Language": "en",
+            "Uri": "/redfish/v1/JsonSchemas/NvidiaPowerComplianceManager/NvidiaPowerComplianceManager.json"
+        }
+    ],
+    "Name": "NvidiaPowerComplianceManager schema",
+    "Schema": "NvidiaPowerComplianceManager.NvidiaPowerComplianceManager"
+}

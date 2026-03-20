@@ -1,0 +1,130 @@
+{
+    "$id": "/schemas/v1/JsonSchemas/NvidiaChassis.v1_0_0.json",
+    "$schema": "http://redfish.dmtf.org/schemas/v1/redfish-schema-v1.json",
+    "copyright": "Copyright 2021-2024 NVIDIA. For the full NVIDIA copyright policy, see LICENSE.md",
+    "definitions": {
+        "BackgroundCopyStatus": {
+            "enum": [
+                "Pending",
+                "InProgress",
+                "Completed"
+            ],
+            "enumDescriptions": {
+                "Completed": "Background copy is completed.  This value shall represent that the background copy operation is completed successfully.",
+                "InProgress": "Background copy is in progress.  This value shall represent that the background copy operation is in progress.",
+                "Pending": "No background copy is in progress.  This value shall represent that the background copy operation is pending and has not yet begun to execute."
+            },
+            "type": "string"
+        },
+        "NvidiaChassis": {
+            "additionalProperties": false,
+            "patternProperties": {
+                "^([a-zA-Z_][a-zA-Z0-9_]*)?@(odata|Redfish|Message)\\.[a-zA-Z_][a-zA-Z0-9_]*$": {
+                    "description": "This property shall specify a valid odata or Redfish property.",
+                    "type": [
+                        "array",
+                        "boolean",
+                        "integer",
+                        "number",
+                        "null",
+                        "object",
+                        "string"
+                    ]
+                }
+            },
+            "properties": {
+                "AutomaticBackgroundCopyEnabled": {
+                    "description": "An indication whether automatic copy policy is enabled for this ERoT.",
+                    "longDescription": "This property shall indicate whether automatic copy policy is enabled for this ERoT.",
+                    "readonly": false,
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "BackgroundCopyStatus": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/definitions/BackgroundCopyStatus"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "The status of background copy operation as indicated by this ERoT.",
+                    "longDescription": "This property shall contain the status of background copy operation as indicated by this ERoT.",
+                    "readonly": true
+                },
+                "ComponentsProtected": {
+                    "description": "An array of links to resources that this component provides integrity protection.",
+                    "items": {
+                        "$ref": "http://redfish.dmtf.org/schemas/v1/odata-v4.json#/definitions/idRef"
+                    },
+                    "longDescription": "This property shall contain an array of links to resources that this component provides integrity protection.",
+                    "readonly": true,
+                    "type": "array"
+                },
+                "ComponentsProtected@odata.count": {
+                    "$ref": "http://redfish.dmtf.org/schemas/v1/odata-v4.json#/definitions/count"
+                },
+                "HardwareWriteProtected": {
+                    "description": "An indication whether the hardware write protection jumper is present.",
+                    "longDescription": "This property shall indicate the hardware write protection jumper status, where a value `true` shall indicate that the hardware write protection jumper is present, and all requests for software write protection will be ignored.",
+                    "readonly": true,
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "HardwareWriteProtectedControl": {
+                    "description": "An indication whether the hardware write protection is enabled.",
+                    "longDescription": "This property shall indicate the status of WP_HW_CTRL_N, where a value `true` shall indicate that the status of WP_HW_CTRL_N is enabled, and all requests for software write protection will be ignored.",
+                    "readonly": true,
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "InbandUpdatePolicyEnabled": {
+                    "description": "An indication whether inband update policy is enabled by this ERoT.",
+                    "longDescription": "This property shall indicate whether inband update policy is enabled by this ERoT.  If `false`, inband update policy is disabled, meaning both AP_FW and EC_FW are not allowed to update from the host.",
+                    "readonly": false,
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "PCIeReferenceClockCount": {
+                    "description": "The number of PCIe reference clock and reset pairs on this baseboard.",
+                    "longDescription": "This property shall contain the number of PCIe reference clock and reset pairs on this baseboard.",
+                    "readonly": true,
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "PartNumber": {
+                    "description": "The chassis part number.",
+                    "longDescription": "This property shall contain the chassis part number that allows partners to populate.",
+                    "readonly": false,
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "SerialNumber": {
+                    "description": "The chassis serial number.",
+                    "longDescription": "This property shall contain the chassis serial number that allows partners to populate.",
+                    "readonly": false,
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "type": "object"
+        }
+    },
+    "owningEntity": "NVIDIA",
+    "title": "#NvidiaChassis.v1_0_0"
+}

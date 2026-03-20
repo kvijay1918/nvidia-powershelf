@@ -1,0 +1,18 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#JsonSchemaFile.JsonSchemaFile",
+    "@odata.id": "/redfish/v1/JsonSchemas/NvidiaManagedEntityGroup",
+    "@odata.type": "#JsonSchemaFile.v1_1_4.JsonSchemaFile",
+    "Description": "NvidiaManagedEntityGroup schema",
+    "Id": "NvidiaManagedEntityGroup",
+    "Languages": [
+        "en"
+    ],
+    "Location": [
+        {
+            "Language": "en",
+            "Uri": "/redfish/v1/JsonSchemas/NvidiaManagedEntityGroup/NvidiaManagedEntityGroup.json"
+        }
+    ],
+    "Name": "NvidiaManagedEntityGroup schema",
+    "Schema": "NvidiaManagedEntityGroup.NvidiaManagedEntityGroup"
+}

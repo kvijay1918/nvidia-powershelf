@@ -1,0 +1,14 @@
+{
+    "@odata.id": "/redfish/v1/Managers/PMC_0/VirtualMedia",
+    "@odata.type": "#VirtualMediaCollection.VirtualMediaCollection",
+    "Members": [
+        {
+            "@odata.id": "/redfish/v1/Managers/PMC_0/VirtualMedia/USB1"
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/PMC_0/VirtualMedia/USB2"
+        }
+    ],
+    "Members@odata.count": 2,
+    "Name": "Virtual Media Services"
+}

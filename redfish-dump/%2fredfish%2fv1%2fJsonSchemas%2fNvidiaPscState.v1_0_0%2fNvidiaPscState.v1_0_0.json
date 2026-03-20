@@ -1,0 +1,122 @@
+{
+    "$id": "/schemas/v1/JsonSchemas/NvidiaPscState.v1_0_0.json",
+    "$ref": "#/definitions/NvidiaPscState",
+    "$schema": "http://redfish.dmtf.org/schemas/v1/redfish-schema-v1.json",
+    "copyright": "Copyright 2021-2024 NVIDIA. For the full NVIDIA copyright policy, see LICENSE.md",
+    "definitions": {
+        "NvidiaPscState": {
+            "additionalProperties": false,
+            "patternProperties": {
+                "^([a-zA-Z_][a-zA-Z0-9_]*)?@(odata|Redfish|Message)\\.[a-zA-Z_][a-zA-Z0-9_]*$": {
+                    "description": "This property shall specify a valid odata or Redfish property.",
+                    "type": [
+                        "array",
+                        "boolean",
+                        "integer",
+                        "number",
+                        "null",
+                        "object",
+                        "string"
+                    ]
+                }
+            },
+            "properties": {
+                "@odata.context": {
+                    "$ref": "http://redfish.dmtf.org/schemas/v1/odata-v4.json#/definitions/context"
+                },
+                "@odata.etag": {
+                    "$ref": "http://redfish.dmtf.org/schemas/v1/odata-v4.json#/definitions/etag"
+                },
+                "@odata.id": {
+                    "$ref": "http://redfish.dmtf.org/schemas/v1/odata-v4.json#/definitions/id"
+                },
+                "@odata.type": {
+                    "$ref": "http://redfish.dmtf.org/schemas/v1/odata-v4.json#/definitions/type"
+                },
+                "Description": {
+                    "anyOf": [
+                        {
+                            "$ref": "http://redfish.dmtf.org/schemas/v1/Resource.json#/definitions/Description"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "readonly": true
+                },
+                "Id": {
+                    "$ref": "http://redfish.dmtf.org/schemas/v1/Resource.json#/definitions/Id",
+                    "readonly": true
+                },
+                "MillisecondsSinceLastHeartbeat": {
+                    "description": "The number of milliseconds since last heart beat of the PSC.",
+                    "longDescription": "This property shall indicate the number of milliseconds since last heart beat of the PSC.",
+                    "maximum": 9223372036854775807,
+                    "minimum": 0,
+                    "readonly": true,
+                    "type": "integer"
+                },
+                "Name": {
+                    "$ref": "http://redfish.dmtf.org/schemas/v1/Resource.json#/definitions/Name",
+                    "readonly": true
+                },
+                "NumOfOperationalPsus": {
+                    "description": "The current number of operational PSUs.",
+                    "longDescription": "This property shall indicate the current number of operational PSUs.",
+                    "maximum": 9223372036854775807,
+                    "minimum": 0,
+                    "readonly": true,
+                    "type": "integer"
+                },
+                "Oem": {
+                    "$ref": "http://redfish.dmtf.org/schemas/v1/Resource.json#/definitions/Oem",
+                    "description": "The OEM extension property.",
+                    "longDescription": "This property shall contain the OEM extensions.  All values for properties that this object contains shall conform to the Redfish Specification-described requirements."
+                },
+                "PowerBrakeAssert": {
+                    "description": "Whether Power Brake Assert was triggered.",
+                    "longDescription": "This property shall indicate whether Power Brake Assert was triggered.",
+                    "readonly": true,
+                    "type": "boolean"
+                },
+                "PscId": {
+                    "description": "The Id of the Power Shelf Controller.",
+                    "longDescription": "This property shall indicate the Id of the Power Shelf Controller.",
+                    "readonly": true,
+                    "type": "string"
+                },
+                "Status": {
+                    "$ref": "#/definitions/StatusType",
+                    "description": "The status of the Power Shelf Controller.",
+                    "longDescription": "This property shall indicate the status of the Power Shelf Controller.",
+                    "readonly": true
+                }
+            },
+            "required": [
+                "PscId",
+                "@odata.id",
+                "@odata.type",
+                "Id",
+                "Name"
+            ],
+            "type": "object"
+        },
+        "StatusType": {
+            "enum": [
+                "Configured",
+                "NotResponding",
+                "Operational",
+                "Unknown"
+            ],
+            "enumDescriptions": {
+                "Configured": "Indicate the Power Shelf Controller was configured.",
+                "NotResponding": "Indicate the Power Shelf Controller is not responding.",
+                "Operational": "Indicate the Power Shelf Controller is currently working.",
+                "Unknown": "Indicate the Power Shelf Controller status is unknown."
+            },
+            "type": "string"
+        }
+    },
+    "owningEntity": "NVIDIA",
+    "title": "#NvidiaPscState.v1_0_0.NvidiaPscState"
+}

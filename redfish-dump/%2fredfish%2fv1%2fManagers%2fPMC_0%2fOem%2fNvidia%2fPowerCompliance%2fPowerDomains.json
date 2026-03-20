@@ -1,0 +1,17 @@
+{
+    "@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/PowerDomains",
+    "@odata.type": "#NvidiaPowerDomainCollection.NvidiaPowerDomainCollection",
+    "Name": "Power Manager Domains",
+    "Members@odata.count": 3,
+    "Members": [
+        {
+            "@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/PowerDomains/MaxEDPDomain"
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/PowerDomains/CustomDomain"
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/PowerDomains/NominalDomain"
+        }
+    ]
+}

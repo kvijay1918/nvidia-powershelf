@@ -1,0 +1,23 @@
+{
+    "@odata.id": "/redfish/v1/UpdateService/Oem/Nvidia/CommitImageActionInfo",
+    "@odata.type": "#ActionInfo.v1_2_0.ActionInfo",
+    "Id": "CommitImageActionInfo",
+    "Name": "CommitImage Action Info",
+    "Parameters": [
+        {
+            "AllowableValues": [
+                "/redfish/v1/UpdateService/FirmwareInventory/FW_PMC_0",
+                "/redfish/v1/UpdateService/FirmwareInventory/FW_MCU_0",
+                "/redfish/v1/UpdateService/FirmwareInventory/FW_PSU_1",
+                "/redfish/v1/UpdateService/FirmwareInventory/FW_PSU_2",
+                "/redfish/v1/UpdateService/FirmwareInventory/FW_PSU_3",
+                "/redfish/v1/UpdateService/FirmwareInventory/FW_PSU_4",
+                "/redfish/v1/UpdateService/FirmwareInventory/FW_PSU_5",
+                "/redfish/v1/UpdateService/FirmwareInventory/FW_PSU_6"            
+            ],
+            "DataType": "StringArray",
+            "Name": "Targets",
+            "Required": "false"
+        }
+    ]
+}

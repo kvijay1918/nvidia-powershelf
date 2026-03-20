@@ -1,0 +1,13 @@
+{
+    "@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/PowerDomains/MaxEDPDomain/PowerPolicies/EDPWarningPolicy",
+    "@odata.type": "#NvidiaPowerPolicy.v1_0_0.NvidiaPowerPolicy",
+    "Id": "EDPWarningPolicy",
+    "Name": "EDP Warning Policy",
+    "Type": "Inclusive",
+    "Min": 65000,
+    "Max": 66000,
+    "Unit": "Watts",
+    "DwellTime": "PT0.001S",
+    "AutoDeassertPowerBrake": false,
+    "PolicyActions": "SendEvent"
+}

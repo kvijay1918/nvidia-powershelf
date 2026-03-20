@@ -1,0 +1,132 @@
+{
+    "$id": "/schemas/v1/JsonSchemas/NvidiaManager.json",
+    "$schema": "http://redfish.dmtf.org/schemas/v1/redfish-schema-v1.json",
+    "copyright": "Copyright 2021-2024 NVIDIA. For the full NVIDIA copyright policy, see LICENSE.md",
+    "definitions": {
+        "AsyncOOBRawCommand": {
+            "anyOf": [
+                {
+                    "$ref": "/schemas/v1/JsonSchemas/NvidiaManager.v1_0_0.json#/definitions/AsyncOOBRawCommand"
+                },
+                {
+                    "$ref": "/schemas/v1/JsonSchemas/NvidiaManager.v1_1_0.json#/definitions/AsyncOOBRawCommand"
+                },
+                {
+                    "$ref": "/schemas/v1/JsonSchemas/NvidiaManager.v1_2_0.json#/definitions/AsyncOOBRawCommand"
+                },
+                {
+                    "$ref": "/schemas/v1/JsonSchemas/NvidiaManager.v1_3_0.json#/definitions/AsyncOOBRawCommand"
+                },
+                {
+                    "$ref": "/schemas/v1/JsonSchemas/NvidiaManager.v1_4_0.json#/definitions/AsyncOOBRawCommand"
+                },
+                {
+                    "$ref": "/schemas/v1/JsonSchemas/NvidiaManager.v1_5_0.json#/definitions/AsyncOOBRawCommand"
+                },
+                {
+                    "$ref": "/schemas/v1/JsonSchemas/NvidiaManager.v1_6_0.json#/definitions/AsyncOOBRawCommand"
+                }
+            ],
+            "description": "This action is used to invoke an asynchronous command defined in SMBPBI specification.",
+            "longDescription": "This action shall invoke an asynchronous command defined in SMBPBI specification."
+        },
+        "NSMRawCommand": {
+            "anyOf": [
+                {
+                    "$ref": "/schemas/v1/JsonSchemas/NvidiaManager.v1_0_0.json#/definitions/NSMRawCommand"
+                },
+                {
+                    "$ref": "/schemas/v1/JsonSchemas/NvidiaManager.v1_1_0.json#/definitions/NSMRawCommand"
+                },
+                {
+                    "$ref": "/schemas/v1/JsonSchemas/NvidiaManager.v1_2_0.json#/definitions/NSMRawCommand"
+                },
+                {
+                    "$ref": "/schemas/v1/JsonSchemas/NvidiaManager.v1_3_0.json#/definitions/NSMRawCommand"
+                },
+                {
+                    "$ref": "/schemas/v1/JsonSchemas/NvidiaManager.v1_4_0.json#/definitions/NSMRawCommand"
+                },
+                {
+                    "$ref": "/schemas/v1/JsonSchemas/NvidiaManager.v1_5_0.json#/definitions/NSMRawCommand"
+                },
+                {
+                    "$ref": "/schemas/v1/JsonSchemas/NvidiaManager.v1_6_0.json#/definitions/NSMRawCommand"
+                }
+            ],
+            "description": "This action is used to invoke a raw command defined in the NVIDIA System Management (NSM) API Base Specification.",
+            "longDescription": "This action shall invoke a raw command defined in the NVIDIA System Management (NSM) API Base Specification."
+        },
+        "ResetToDefaults": {
+            "anyOf": [
+                {
+                    "$ref": "/schemas/v1/JsonSchemas/NvidiaManager.v1_0_0.json#/definitions/ResetToDefaults"
+                },
+                {
+                    "$ref": "/schemas/v1/JsonSchemas/NvidiaManager.v1_1_0.json#/definitions/ResetToDefaults"
+                },
+                {
+                    "$ref": "/schemas/v1/JsonSchemas/NvidiaManager.v1_2_0.json#/definitions/ResetToDefaults"
+                },
+                {
+                    "$ref": "/schemas/v1/JsonSchemas/NvidiaManager.v1_3_0.json#/definitions/ResetToDefaults"
+                },
+                {
+                    "$ref": "/schemas/v1/JsonSchemas/NvidiaManager.v1_4_0.json#/definitions/ResetToDefaults"
+                },
+                {
+                    "$ref": "/schemas/v1/JsonSchemas/NvidiaManager.v1_5_0.json#/definitions/ResetToDefaults"
+                },
+                {
+                    "$ref": "/schemas/v1/JsonSchemas/NvidiaManager.v1_6_0.json#/definitions/ResetToDefaults"
+                }
+            ],
+            "description": "The reset action resets the manager settings to factory defaults as specified by NVIDIA.",
+            "longDescription": "This action shall reset the manager settings to factory defaults as specified by NVIDIA.  This action will delete all log entries and diagnostic data."
+        },
+        "SWErrorInjection": {
+            "anyOf": [
+                {
+                    "$ref": "/schemas/v1/JsonSchemas/NvidiaManager.v1_4_0.json#/definitions/SWErrorInjection"
+                },
+                {
+                    "$ref": "/schemas/v1/JsonSchemas/NvidiaManager.v1_5_0.json#/definitions/SWErrorInjection"
+                },
+                {
+                    "$ref": "/schemas/v1/JsonSchemas/NvidiaManager.v1_6_0.json#/definitions/SWErrorInjection"
+                }
+            ],
+            "description": "This action is used to perform software error injections on a debug firmware image.",
+            "longDescription": "This action shall perform software error injections on a debug firmware image, without hardware interactions."
+        },
+        "SyncOOBRawCommand": {
+            "anyOf": [
+                {
+                    "$ref": "/schemas/v1/JsonSchemas/NvidiaManager.v1_0_0.json#/definitions/SyncOOBRawCommand"
+                },
+                {
+                    "$ref": "/schemas/v1/JsonSchemas/NvidiaManager.v1_1_0.json#/definitions/SyncOOBRawCommand"
+                },
+                {
+                    "$ref": "/schemas/v1/JsonSchemas/NvidiaManager.v1_2_0.json#/definitions/SyncOOBRawCommand"
+                },
+                {
+                    "$ref": "/schemas/v1/JsonSchemas/NvidiaManager.v1_3_0.json#/definitions/SyncOOBRawCommand"
+                },
+                {
+                    "$ref": "/schemas/v1/JsonSchemas/NvidiaManager.v1_4_0.json#/definitions/SyncOOBRawCommand"
+                },
+                {
+                    "$ref": "/schemas/v1/JsonSchemas/NvidiaManager.v1_5_0.json#/definitions/SyncOOBRawCommand"
+                },
+                {
+                    "$ref": "/schemas/v1/JsonSchemas/NvidiaManager.v1_6_0.json#/definitions/SyncOOBRawCommand"
+                }
+            ],
+            "description": "This action is used to invoke a synchronous command defined in SMBPBI specification.",
+            "longDescription": "This action shall invoke a synchronous command defined in SMBPBI specification."
+        }
+    },
+    "owningEntity": "NVIDIA",
+    "title": "#NvidiaManager"
+}

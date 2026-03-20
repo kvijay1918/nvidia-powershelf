@@ -1,0 +1,15 @@
+{
+    "@odata.id": "/redfish/v1/Chassis/PowerShelf_0/Sensors/ps1_output_power",
+    "@odata.type": "#Sensor.v1_4_0.Sensor",
+    "Id": "ps1_output_power",
+    "Name": "Psu1 Output Power",
+    "Reading": 490.0,
+    "ReadingRangeMax": 3200.0,
+    "ReadingRangeMin": 0.0,
+    "ReadingType": "Power",
+    "ReadingUnits": "W",
+    "Status": {
+        "Health": "OK",
+        "State": "Enabled"
+    }
+}

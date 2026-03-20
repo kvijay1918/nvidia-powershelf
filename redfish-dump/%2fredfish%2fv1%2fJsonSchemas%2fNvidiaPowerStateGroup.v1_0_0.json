@@ -1,0 +1,18 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#JsonSchemaFile.JsonSchemaFile",
+    "@odata.id": "/redfish/v1/JsonSchemas/NvidiaPowerStateGroup.v1_0_0",
+    "@odata.type": "#JsonSchemaFile.v1_1_4.JsonSchemaFile",
+    "Description": "NvidiaPowerStateGroup.v1_0_0 schema",
+    "Id": "NvidiaPowerStateGroup.v1_0_0",
+    "Languages": [
+        "en"
+    ],
+    "Location": [
+        {
+            "Language": "en",
+            "Uri": "/redfish/v1/JsonSchemas/NvidiaPowerStateGroup.v1_0_0/NvidiaPowerStateGroup.v1_0_0.json"
+        }
+    ],
+    "Name": "NvidiaPowerStateGroup.v1_0_0 schema",
+    "Schema": "NvidiaPowerStateGroup.v1_0_0.NvidiaPowerStateGroup"
+}

@@ -1,0 +1,17 @@
+{
+    "@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/PowerStateGroup/PowerShelfControllers",
+    "@odata.type": "#NvidiaPscStateCollection.NvidiaPscStateCollection",
+    "Name": "Power Shelf Controllers States",
+    "Members@odata.count": 3,
+    "Members": [
+        {
+            "@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/PowerStateGroup/PowerShelfControllers/1"
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/PowerStateGroup/PowerShelfControllers/2"
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/PowerStateGroup/PowerShelfControllers/3"
+        }
+    ]
+}

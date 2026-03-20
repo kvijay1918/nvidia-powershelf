@@ -1,0 +1,10 @@
+{
+    "@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/PowerStateGroup/PowerSupplies/2",
+    "@odata.type": "#NvidiaPsuState.v1_0_0.NvidiaPsuState",
+    "Id": "2",
+    "Name": "States for PowerSupply 2",
+    "PsuId": "2",
+    "Presence": true,
+    "Input1Active": false,
+    "Input2Active": true
+}

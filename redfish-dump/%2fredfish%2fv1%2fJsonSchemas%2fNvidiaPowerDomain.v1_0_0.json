@@ -1,0 +1,18 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#JsonSchemaFile.JsonSchemaFile",
+    "@odata.id": "/redfish/v1/JsonSchemas/NvidiaPowerDomain.v1_0_0",
+    "@odata.type": "#JsonSchemaFile.v1_1_4.JsonSchemaFile",
+    "Description": "NvidiaPowerDomain.v1_0_0 schema",
+    "Id": "NvidiaPowerDomain.v1_0_0",
+    "Languages": [
+        "en"
+    ],
+    "Location": [
+        {
+            "Language": "en",
+            "Uri": "/redfish/v1/JsonSchemas/NvidiaPowerDomain.v1_0_0/NvidiaPowerDomain.v1_0_0.json"
+        }
+    ],
+    "Name": "NvidiaPowerDomain.v1_0_0 schema",
+    "Schema": "NvidiaPowerDomain.v1_0_0.NvidiaPowerDomain"
+}

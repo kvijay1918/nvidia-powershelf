@@ -1,0 +1,13 @@
+{
+    "@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/PowerDomains/MaxEDPDomain/PowerPolicies/MaxEDPPolicy",
+    "@odata.type": "#NvidiaPowerPolicy.v1_0_0.NvidiaPowerPolicy",
+    "Id": "MaxEDPPolicy",
+    "Name": "MaxEDPPolicy",
+    "Type": "Inclusive",
+    "Min": 66000,
+    "Max": 9223372036854775807,
+    "Unit": "Watts",
+    "DwellTime": "PT0.001S",
+    "AutoDeassertPowerBrake": false,
+    "PolicyActions": "AssertPowerBrake"
+}

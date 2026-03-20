@@ -1,0 +1,27 @@
+{
+    "$id": "/schemas/v1/JsonSchemas/NvidiaManagedEntity.json",
+    "$ref": "#/definitions/NvidiaManagedEntity",
+    "$schema": "http://redfish.dmtf.org/schemas/v1/redfish-schema-v1.json",
+    "copyright": "Copyright 2021-2024 NVIDIA. For the full NVIDIA copyright policy, see LICENSE.md",
+    "definitions": {
+        "NvidiaManagedEntity": {
+            "anyOf": [
+                {
+                    "$ref": "http://redfish.dmtf.org/schemas/v1/odata-v4.json#/definitions/idRef"
+                },
+                {
+                    "$ref": "/schemas/v1/JsonSchemas/NvidiaManagedEntity.v1_0_0.json#/definitions/NvidiaManagedEntity"
+                }
+            ],
+            "deletable": true,
+            "insertable": false,
+            "updatable": true,
+            "uris": [
+                "/redfish/v1/Managers/{ManagerId}/Oem/Nvidia/PowerCompliance/ManagedEntityGroups/{ManagedEntityGroupId}/ManagedEntities/{ManagedEntityId}",
+                "/redfish/v1/Managers/{ManagerId}/Oem/Nvidia/PowerCompliance/ManagedEntityGroups/{ManagedEntityGroupId}/ManagedEntities/{ManagedEntityId}/"
+            ]
+        }
+    },
+    "owningEntity": "NVIDIA",
+    "title": "#NvidiaManagedEntity.NvidiaManagedEntity"
+}

@@ -1,0 +1,22 @@
+{
+    "@odata.id": "/redfish/v1/Managers/PMC_0/VirtualMedia/USB1",
+    "@odata.type": "#VirtualMedia.v1_3_0.VirtualMedia",
+    "Actions": {
+        "#VirtualMedia.EjectMedia": {
+            "target": "/redfish/v1/Managers/PMC_0/VirtualMedia/USB1/Actions/VirtualMedia.EjectMedia"
+        },
+        "#VirtualMedia.InsertMedia": {
+            "target": "/redfish/v1/Managers/PMC_0/VirtualMedia/USB1/Actions/VirtualMedia.InsertMedia"
+        }
+    },
+    "ConnectedVia": "NotConnected",
+    "Id": "USB1",
+    "Inserted": false,
+    "MediaTypes": [
+        "CD",
+        "USBStick"
+    ],
+    "Name": "Virtual Removable Media",
+    "TransferMethod": "Stream",
+    "WriteProtected": true
+}

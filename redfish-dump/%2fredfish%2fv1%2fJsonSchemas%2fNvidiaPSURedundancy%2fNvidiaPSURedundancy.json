@@ -1,0 +1,25 @@
+{
+    "$id": "/schemas/v1/JsonSchemas/NvidiaPSURedundancy.json",
+    "$ref": "#/definitions/NvidiaPSURedundancy",
+    "$schema": "http://redfish.dmtf.org/schemas/v1/redfish-schema-v1.json",
+    "copyright": "Copyright 2021-2024 NVIDIA. For the full NVIDIA copyright policy, see LICENSE.md",
+    "definitions": {
+        "NvidiaPSURedundancy": {
+            "anyOf": [
+                {
+                    "$ref": "http://redfish.dmtf.org/schemas/v1/odata-v4.json#/definitions/idRef"
+                },
+                {
+                    "$ref": "/schemas/v1/JsonSchemas/NvidiaPSURedundancy.v1_0_0.json#/definitions/NvidiaPSURedundancy"
+                }
+            ],
+            "description": "The PSU Redundancy settings used to calculate Max Power for the rack.",
+            "longDescription": "This resource shall represent the PSU Redundancy settings used to calculate the Max Power that the rack should support and used to program the MaxEdpDomain settings as well as the Modify Power Limit Configuration setting.",
+            "uris": [
+                "/redfish/v1/Managers/{ManagerId}/Oem/Nvidia/PowerCompliance/PSURedundancy"
+            ]
+        }
+    },
+    "owningEntity": "NVIDIA",
+    "title": "#NvidiaPSURedundancy.NvidiaPSURedundancy"
+}

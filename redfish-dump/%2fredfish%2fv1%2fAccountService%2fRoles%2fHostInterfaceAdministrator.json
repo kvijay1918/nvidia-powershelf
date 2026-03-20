@@ -1,0 +1,20 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#Role.Role",
+    "@odata.id": "/redfish/v1/AccountService/Roles/HostInterfaceAdministrator",
+    "@odata.type": "#Role.v1_3_0.Role",
+    "AssignedPrivileges": [
+        "Login",
+        "ConfigureUsers",
+        "ConfigureManager",
+        "ConfigureSelf",
+        "ConfigureComponents"
+    ],
+    "Description": "Host Interface Administrator",
+    "Id": "HostInterfaceAdministrator",
+    "IsPredefined": true,
+    "Name": "Host Interface Administrator",
+    "OemPrivileges": [
+        "ConfigureHostInterface"
+    ],
+    "RoleId": "HostInterfaceAdministrator"
+}

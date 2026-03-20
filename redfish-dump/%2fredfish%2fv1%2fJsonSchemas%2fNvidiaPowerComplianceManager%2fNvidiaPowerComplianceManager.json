@@ -1,0 +1,29 @@
+{
+    "$id": "/schemas/v1/JsonSchemas/NvidiaPowerComplianceManager.json",
+    "$ref": "#/definitions/NvidiaPowerComplianceManager",
+    "$schema": "http://redfish.dmtf.org/schemas/v1/redfish-schema-v1.json",
+    "copyright": "Copyright 2021-2024 NVIDIA. For the full NVIDIA copyright policy, see LICENSE.md",
+    "definitions": {
+        "NvidiaPowerComplianceManager": {
+            "anyOf": [
+                {
+                    "$ref": "http://redfish.dmtf.org/schemas/v1/odata-v4.json#/definitions/idRef"
+                },
+                {
+                    "$ref": "/schemas/v1/JsonSchemas/NvidiaPowerComplianceManager.v1_0_0.json#/definitions/NvidiaPowerComplianceManager"
+                }
+            ],
+            "deletable": false,
+            "description": "The `NvidiaPowerComplianceManager` schema describes the Power Compliance Manager service resource.",
+            "insertable": false,
+            "longDescription": "This resource shall represent the Power Compliance Manager service resource.",
+            "updatable": false,
+            "uris": [
+                "/redfish/v1/Managers/{ManagerId}/Oem/Nvidia/PowerCompliance",
+                "/redfish/v1/Managers/{ManagerId}/Oem/Nvidia/PowerCompliance/"
+            ]
+        }
+    },
+    "owningEntity": "NVIDIA",
+    "title": "#NvidiaPowerComplianceManager.NvidiaPowerComplianceManager"
+}

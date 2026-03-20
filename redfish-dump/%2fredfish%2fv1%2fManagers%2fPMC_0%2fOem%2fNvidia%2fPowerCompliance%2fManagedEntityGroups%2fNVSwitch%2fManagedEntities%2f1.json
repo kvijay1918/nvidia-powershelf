@@ -1,0 +1,11 @@
+{
+    "@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/ManagedEntityGroups/NVSwitch/ManagedEntities/1",
+    "@odata.type": "#NvidiaManagedEntity.v1_0_0.NvidiaManagedEntity",
+    "Id": "1",
+    "Name": "NVSwitch Managed Entity 1",
+    "TransportProtocol": "UDP",
+    "IPv4Address": {
+        "Address": "10.0.0.1"
+    },
+    "Port": 15000
+}

@@ -1,0 +1,19 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#ActionInfo.ActionInfo",
+    "@odata.id": "/redfish/v1/Managers/PMC_0/ResetActionInfo",
+    "@odata.type": "#ActionInfo.v1_1_2.ActionInfo",
+    "Id": "ResetActionInfo",
+    "Name": "Reset Action Info",
+    "Parameters": [
+        {
+            "AllowableValues": [
+                "GracefulRestart",
+                "ForceRestart",
+                "GracefulShutdown"
+            ],
+            "DataType": "String",
+            "Name": "ResetType",
+            "Required": true
+        }
+    ]
+}

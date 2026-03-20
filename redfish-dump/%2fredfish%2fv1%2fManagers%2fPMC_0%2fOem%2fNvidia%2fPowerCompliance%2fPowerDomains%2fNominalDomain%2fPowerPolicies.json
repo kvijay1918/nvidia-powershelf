@@ -1,0 +1,11 @@
+{
+    "@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/PowerDomains/NominalDomain/PowerPolicies",
+    "@odata.type": "#NvidiaPowerPolicyCollection.NvidiaPowerPolicyCollection",
+    "Name": "Rack Power Manager Policies",
+    "Members@odata.count": 1,
+    "Members": [
+        {
+            "@odata.id": "/redfish/v1/Managers/PMC_0/Oem/Nvidia/PowerCompliance/PowerDomains/NominalDomain/PowerPolicies/NominalEDPPolicy"
+        }
+    ]
+}
